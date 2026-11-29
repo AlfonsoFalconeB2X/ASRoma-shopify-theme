@@ -46,7 +46,7 @@
           "type": "image",
           "name": "Black Friday",
           "settings": {
-            "start_date": "2026-11-29 19:57",
+            "start_date": "2026-11-29 19:55",
             "end_date": "2026-11-30 23:57",
             "image": "shopify://shop_images/2500x900-slider-black-friday-HOME-jersey-ita.jpg",
             "mobile_image": "shopify://shop_images/1200x1600-slider-black-friday-home-jersey_ITA.jpg",
