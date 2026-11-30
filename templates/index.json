@@ -138,7 +138,7 @@
           "type": "image",
           "name": "Home Kit 26/27",
           "settings": {
-            "start_date": "",
+            "start_date": "2026-11-30 23:59",
             "end_date": "",
             "image": "shopify://shop_images/3200x1200-slider-as-roma-home-kit-26-27.webp",
             "mobile_image": "shopify://shop_images/1200x1600-slider-as-roma-home-kit-26-27..jpg",
@@ -629,7 +629,7 @@
           "settings": {
             "style": "outline",
             "text": "",
-            "url": "shopify://collections/christmas-the-original-x-as-roma",
+            "url": "shopify://collections/idee-regalo",
             "button_style": "link",
             "button_variant": "secondary"
           }
