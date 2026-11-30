@@ -14,12 +14,6 @@
     "announcement_bar_McT9Bq": {
       "type": "announcement-bar",
       "blocks": {
-        "message_neBY8T": {
-          "type": "message",
-          "settings": {
-            "text": "<a href=\"/collections/black-friday-as-roma\" title=\"Black Friday\">Black Friday fino al 60% 🔥</a>"
-          }
-        },
         "message_YMzxbQ": {
           "type": "message",
           "settings": {
@@ -49,7 +43,6 @@
         }
       },
       "block_order": [
-        "message_neBY8T",
         "message_YMzxbQ",
         "message_cxYN7R",
         "message_F8NQaN",
