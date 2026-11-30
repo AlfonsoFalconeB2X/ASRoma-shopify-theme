@@ -645,7 +645,7 @@
         "image": "shopify://shop_images/2500x900-slider-christmas-the-original-logo.jpg",
         "mobile_image": "shopify://shop_images/1100x1500-slider-christmas-the-original.webp",
         "enable_image_link": true,
-        "image_link": "shopify://collections/christmas-the-original-x-as-roma",
+        "image_link": "shopify://collections/idee-regalo",
         "allow_transparent_header": false,
         "reveal_on_scroll": true,
         "remove_vertical_spacing": false,
