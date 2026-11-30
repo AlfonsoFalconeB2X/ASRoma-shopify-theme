@@ -106,7 +106,6 @@
         "image_J3t83i": {
           "type": "image",
           "name": "Adidas Originals",
-          "disabled": true,
           "settings": {
             "start_date": "",
             "end_date": "",
@@ -137,6 +136,7 @@
         "image_F63Mzh": {
           "type": "image",
           "name": "Home Kit 26/27",
+          "disabled": true,
           "settings": {
             "start_date": "2026-11-30 23:59",
             "end_date": "",
