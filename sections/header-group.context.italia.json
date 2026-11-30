@@ -18,10 +18,6 @@
         "cycle_speed": 6
       },
       "blocks": {
-        "message_neBY8T": {
-          "disabled": false,
-          "settings": {}
-        },
         "message_cxYN7R": {
           "disabled": true,
           "settings": {}
@@ -32,7 +28,6 @@
         }
       },
       "block_order": [
-        "message_neBY8T",
         "message_YMzxbQ",
         "message_cxYN7R",
         "message_PqTtHr",
