@@ -22,7 +22,7 @@
           }
         },
         "image_J3t83i": {
-          "disabled": true,
+          "disabled": false,
           "settings": {}
         },
         "image_jFwRbg": {
@@ -30,7 +30,7 @@
           "settings": {}
         },
         "image_F63Mzh": {
-          "disabled": false,
+          "disabled": true,
           "settings": {
             "end_date": "2026-11-26 23:59",
             "image": "shopify://shop_images/3200x1200-slider-as-roma-home-kit-26-27.webp"
@@ -117,7 +117,7 @@
       "blocks": {}
     },
     "image_with_text_overlay_789TTQ": {
-      "disabled": false,
+      "disabled": true,
       "settings": {
         "enable_image_link": true,
         "image_link": "shopify://collections/kit-gara-away"
@@ -243,6 +243,7 @@
   "order": [
     "slideshow",
     "featured_collections_XtrEzn",
+    "featured_collections_c4HQey",
     "featured_collections_Y6jGhz",
     "image_with_text_overlay_yBCyrj",
     "featured_collections_cYJfTj",
@@ -253,7 +254,6 @@
     "image_with_text_overlay_j8nrRg",
     "featured_collections_jdaTBY",
     "image_with_text_overlay_789TTQ",
-    "featured_collections_c4HQey",
     "image_with_text_overlay_zCiiak",
     "featured_collections_zw9Azr",
     "image_with_text_overlay_xT6TV",
