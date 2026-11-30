@@ -158,10 +158,10 @@
             "button_2_style": "outline",
             "button_2_variant": "secondary",
             "background": "",
-            "background_opacity": 50,
+            "background_opacity": 0,
             "text_color": "#ffffff",
             "border_color": "",
-            "gradient_overlay": "linear-gradient(180deg, rgba(54, 54, 54, 0.2), rgba(4, 4, 4, 0.65) 100%)"
+            "gradient_overlay": "linear-gradient(180deg, rgba(NaN, NaN, NaN, 0), rgba(4, 4, 4, 0.65) 100%)"
           }
         },
         "image_r7gbFB": {
