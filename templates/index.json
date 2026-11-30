@@ -161,7 +161,7 @@
             "background_opacity": 0,
             "text_color": "#ffffff",
             "border_color": "",
-            "gradient_overlay": "linear-gradient(180deg, rgba(NaN, NaN, NaN, 0), rgba(4, 4, 4, 0.65) 100%)"
+            "gradient_overlay": ""
           }
         },
         "image_r7gbFB": {
