@@ -16,6 +16,11 @@
     "slideshow": {
       "settings": {},
       "blocks": {
+        "image_FV3U6m": {
+          "settings": {
+            "start_date": "2026-11-29 19:55"
+          }
+        },
         "image_J3t83i": {
           "disabled": true,
           "settings": {}
@@ -36,11 +41,6 @@
           "settings": {
             "gradient_overlay": "linear-gradient(180deg, rgba(NaN, NaN, NaN, 0), rgba(4, 4, 4, 0.65) 100%)"
           }
-        },
-        "image_FV3U6m": {
-          "settings": {
-            "start_date": "2026-11-29 19:55"
-          }
         }
       },
       "block_order": [
@@ -53,12 +53,12 @@
       ]
     },
     "featured_collections_XtrEzn": {
-      "disabled": false,
+      "disabled": true,
       "settings": {},
       "blocks": {}
     },
     "featured_collections_Y6jGhz": {
-      "disabled": true,
+      "disabled": false,
       "settings": {},
       "blocks": {}
     },
