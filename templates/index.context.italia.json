@@ -57,13 +57,18 @@
       "settings": {},
       "blocks": {}
     },
-    "featured_collections_Y6jGhz": {
+    "featured_collections_c4HQey": {
       "disabled": false,
       "settings": {},
       "blocks": {}
     },
+    "featured_collections_Y6jGhz": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
     "image_with_text_overlay_yBCyrj": {
-      "disabled": false,
+      "disabled": true,
       "settings": {},
       "blocks": {}
     },
@@ -107,12 +112,12 @@
       "blocks": {}
     },
     "image_with_text_overlay_e7VyVW": {
-      "disabled": false,
+      "disabled": true,
       "settings": {},
       "blocks": {}
     },
     "featured_collections_PVHEUF": {
-      "disabled": false,
+      "disabled": true,
       "settings": {},
       "blocks": {}
     },
@@ -122,11 +127,6 @@
         "enable_image_link": true,
         "image_link": "shopify://collections/kit-gara-away"
       },
-      "blocks": {}
-    },
-    "featured_collections_c4HQey": {
-      "disabled": false,
-      "settings": {},
       "blocks": {}
     },
     "image_with_text_overlay_zCiiak": {
@@ -238,31 +238,36 @@
         "product_TaxE3p",
         "product_YgqD4k"
       ]
+    },
+    "featured_collections_ecqrJR": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
     }
   },
   "order": [
     "slideshow",
-    "featured_collections_XtrEzn",
     "featured_collections_c4HQey",
-    "featured_collections_Y6jGhz",
-    "image_with_text_overlay_yBCyrj",
-    "featured_collections_cYJfTj",
+    "featured_collections_XtrEzn",
     "image_with_text_overlay_DPXRU8",
     "react_product_selector_rjQCQY",
-    "image_with_text_overlay_e7VyVW",
-    "featured_collections_PVHEUF",
-    "image_with_text_overlay_j8nrRg",
-    "featured_collections_jdaTBY",
-    "image_with_text_overlay_789TTQ",
+    "image_with_text_overlay_Rd3Jwz",
+    "featured_collections_cYJfTj",
     "image_with_text_overlay_zCiiak",
     "featured_collections_zw9Azr",
+    "image_with_text_overlay_j8nrRg",
+    "featured_collections_jdaTBY",
+    "featured_collections_Y6jGhz",
     "image_with_text_overlay_xT6TV",
     "featured_collections_iCxrqc",
-    "image_with_text_overlay_Rd3Jwz",
-    "featured_collections_ecqrJR",
-    "image_with_text_overlay_Vp3dBY",
+    "image_with_text_overlay_yBCyrj",
+    "image_with_text_overlay_e7VyVW",
+    "featured_collections_PVHEUF",
+    "image_with_text_overlay_789TTQ",
     "image_with_text_overlay_BYy9Q7",
     "featured_collections_MFpNjj",
+    "featured_collections_ecqrJR",
+    "image_with_text_overlay_Vp3dBY",
     "collection_list_LEqCw4",
     "collection_list_NVDbTz",
     "featured_giftcard_AtRUhJ"
