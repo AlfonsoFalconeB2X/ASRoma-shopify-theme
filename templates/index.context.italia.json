@@ -52,42 +52,15 @@
         "image_r7gbFB"
       ]
     },
-    "featured_collections_XtrEzn": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
-    },
     "featured_collections_c4HQey": {
       "disabled": false,
       "settings": {},
       "blocks": {}
     },
-    "featured_collections_Y6jGhz": {
+    "featured_collections_XtrEzn": {
       "disabled": true,
       "settings": {},
       "blocks": {}
-    },
-    "image_with_text_overlay_yBCyrj": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
-    },
-    "featured_collections_cYJfTj": {
-      "disabled": false,
-      "settings": {
-        "stack_products": false,
-        "products_per_row_mobile": "2",
-        "content_position": "start",
-        "main_title": "Idee Regalo Natale"
-      },
-      "blocks": {
-        "collection_NMUj8U": {
-          "disabled": false,
-          "settings": {
-            "products_count": 26
-          }
-        }
-      }
     },
     "image_with_text_overlay_DPXRU8": {
       "disabled": false,
@@ -111,23 +84,33 @@
       "settings": {},
       "blocks": {}
     },
-    "image_with_text_overlay_e7VyVW": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
-    },
-    "featured_collections_PVHEUF": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
-    },
-    "image_with_text_overlay_789TTQ": {
-      "disabled": true,
+    "image_with_text_overlay_Rd3Jwz": {
+      "disabled": false,
       "settings": {
+        "image_size": "auto",
         "enable_image_link": true,
-        "image_link": "shopify://collections/kit-gara-away"
+        "image_link": "shopify://collections/accessori-casa-cucina-carousel",
+        "mobile_image": "shopify://shop_images/1100x1500_Slider_Medaglia_ASRoma.jpg",
+        "image": "shopify://shop_images/2500x900_Medaglia_ASRoma.jpg"
       },
       "blocks": {}
+    },
+    "featured_collections_cYJfTj": {
+      "disabled": false,
+      "settings": {
+        "stack_products": false,
+        "products_per_row_mobile": "2",
+        "content_position": "start",
+        "main_title": "Idee Regalo Natale"
+      },
+      "blocks": {
+        "collection_NMUj8U": {
+          "disabled": false,
+          "settings": {
+            "products_count": 26
+          }
+        }
+      }
     },
     "image_with_text_overlay_zCiiak": {
       "settings": {},
@@ -138,6 +121,11 @@
           }
         }
       }
+    },
+    "featured_collections_Y6jGhz": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
     },
     "image_with_text_overlay_xT6TV": {
       "settings": {},
@@ -160,12 +148,26 @@
         }
       }
     },
-    "image_with_text_overlay_Rd3Jwz": {
-      "disabled": false,
+    "image_with_text_overlay_yBCyrj": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "image_with_text_overlay_e7VyVW": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "featured_collections_PVHEUF": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "image_with_text_overlay_789TTQ": {
+      "disabled": true,
       "settings": {
-        "image_size": "auto",
         "enable_image_link": true,
-        "image_link": "shopify://collections/accessori-casa-cucina-carousel"
+        "image_link": "shopify://collections/kit-gara-away"
       },
       "blocks": {}
     },
@@ -195,6 +197,11 @@
           }
         }
       }
+    },
+    "featured_collections_ecqrJR": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
     },
     "collection_list_LEqCw4": {
       "settings": {},
@@ -238,11 +245,6 @@
         "product_TaxE3p",
         "product_YgqD4k"
       ]
-    },
-    "featured_collections_ecqrJR": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
     }
   },
   "order": [
