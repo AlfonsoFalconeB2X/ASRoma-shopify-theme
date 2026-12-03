@@ -88,10 +88,10 @@
       "disabled": false,
       "settings": {
         "image_size": "auto",
-        "enable_image_link": true,
-        "image_link": "shopify://collections/accessori-casa-cucina-carousel",
+        "image": "shopify://shop_images/2500x900_Medaglia_ASRoma.jpg",
         "mobile_image": "shopify://shop_images/1100x1500_Slider_Medaglia_ASRoma.jpg",
-        "image": "shopify://shop_images/2500x900_Medaglia_ASRoma.jpg"
+        "enable_image_link": true,
+        "image_link": "shopify://products/medaglia-celebrativa-ufficiale-as-roma-2026-27-argento-925-32-mm"
       },
       "blocks": {}
     },
