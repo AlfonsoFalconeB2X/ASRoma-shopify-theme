@@ -714,8 +714,8 @@
       "name": "BANNER medaglia",
       "settings": {
         "image_size": "auto",
-        "image": "shopify://shop_images/Medaglia_ASRoma_Desktop_2500x900_be029181-d9d0-46ba-8631-cbdd60b4b032.jpg",
-        "mobile_image": "shopify://shop_images/Medaglia_ASRoma_Mobile_1100x1500_43a98964-2faa-47b7-a1d1-b24d3893b1de.jpg",
+        "image": "shopify://shop_images/2500x900_Medaglia_ASRoma.jpg",
+        "mobile_image": "shopify://shop_images/1100x1500_Slider_Medaglia_ASRoma.jpg",
         "enable_image_link": true,
         "image_link": "shopify://products/medaglia-celebrativa-ufficiale-as-roma-2026-27-argento-925-32-mm",
         "allow_transparent_header": false,
