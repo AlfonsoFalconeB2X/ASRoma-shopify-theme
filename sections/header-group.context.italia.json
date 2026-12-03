@@ -13,6 +13,33 @@
   },
   "parent": "header-group.json",
   "sections": {
+    "announcement_bar_McT9Bq": {
+      "settings": {
+        "cycle_speed": 6
+      },
+      "blocks": {
+        "message_cxYN7R": {
+          "disabled": true,
+          "settings": {}
+        },
+        "message_PqTtHr": {
+          "disabled": true,
+          "settings": {}
+        },
+        "message_6HJche": {
+          "settings": {
+            "text": "🎁 Ordina entro il 17/12 e ricevi i tuoi regali per Natale.&nbsp;"
+          }
+        }
+      },
+      "block_order": [
+        "message_6HJche",
+        "message_YMzxbQ",
+        "message_cxYN7R",
+        "message_PqTtHr",
+        "message_F8NQaN"
+      ]
+    },
     "header": {
       "settings": {
         "menu": "main-menu-saldi"
@@ -53,28 +80,6 @@
         "mega_menu_dC8ThN",
         "mega_menu_qibbKF",
         "mega_menu_gtPjg9"
-      ]
-    },
-    "announcement_bar_McT9Bq": {
-      "settings": {
-        "cycle_speed": 6
-      },
-      "blocks": {
-        "message_cxYN7R": {
-          "disabled": true,
-          "settings": {}
-        },
-        "message_PqTtHr": {
-          "disabled": true,
-          "settings": {}
-        }
-      },
-      "block_order": [
-        "message_6HJche",
-        "message_YMzxbQ",
-        "message_cxYN7R",
-        "message_PqTtHr",
-        "message_F8NQaN"
       ]
     }
   }
