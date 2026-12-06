@@ -18,24 +18,24 @@
         "cycle_speed": 6
       },
       "blocks": {
+        "message_6HJche": {
+          "settings": {
+            "text": "🎁 Ordina entro il 17/12 e ricevi i tuoi regali per Natale.&nbsp;"
+          }
+        },
         "message_cxYN7R": {
-          "disabled": true,
+          "disabled": false,
           "settings": {}
         },
         "message_PqTtHr": {
           "disabled": true,
           "settings": {}
-        },
-        "message_6HJche": {
-          "settings": {
-            "text": "🎁 Ordina entro il 17/12 e ricevi i tuoi regali per Natale.&nbsp;"
-          }
         }
       },
       "block_order": [
+        "message_cxYN7R",
         "message_6HJche",
         "message_YMzxbQ",
-        "message_cxYN7R",
         "message_PqTtHr",
         "message_F8NQaN"
       ]
