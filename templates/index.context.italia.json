@@ -123,7 +123,7 @@
       }
     },
     "featured_collections_Y6jGhz": {
-      "disabled": true,
+      "disabled": false,
       "settings": {},
       "blocks": {}
     },
@@ -164,7 +164,7 @@
       "blocks": {}
     },
     "image_with_text_overlay_789TTQ": {
-      "disabled": true,
+      "disabled": false,
       "settings": {
         "enable_image_link": true,
         "image_link": "shopify://collections/kit-gara-away"
@@ -249,6 +249,8 @@
   },
   "order": [
     "slideshow",
+    "featured_collections_Y6jGhz",
+    "image_with_text_overlay_789TTQ",
     "featured_collections_c4HQey",
     "featured_collections_XtrEzn",
     "image_with_text_overlay_DPXRU8",
@@ -259,13 +261,11 @@
     "featured_collections_zw9Azr",
     "image_with_text_overlay_j8nrRg",
     "featured_collections_jdaTBY",
-    "featured_collections_Y6jGhz",
     "image_with_text_overlay_xT6TV",
     "featured_collections_iCxrqc",
     "image_with_text_overlay_yBCyrj",
     "image_with_text_overlay_e7VyVW",
     "featured_collections_PVHEUF",
-    "image_with_text_overlay_789TTQ",
     "image_with_text_overlay_BYy9Q7",
     "featured_collections_MFpNjj",
     "featured_collections_ecqrJR",
