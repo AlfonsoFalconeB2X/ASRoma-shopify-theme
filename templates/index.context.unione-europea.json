@@ -25,7 +25,7 @@
         "image_J3t83i": {
           "disabled": false,
           "settings": {
-            "end_date": "2026-11-26 23:58"
+            "end_date": ""
           }
         },
         "image_jFwRbg": {
@@ -55,6 +55,11 @@
         "image_r7gbFB"
       ]
     },
+    "featured_collections_Y6jGhz": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {}
+    },
     "featured_collections_XtrEzn": {
       "disabled": true,
       "settings": {},
@@ -80,11 +85,6 @@
       "blocks": {}
     },
     "react_product_selector_rjQCQY": {
-      "disabled": false,
-      "settings": {},
-      "blocks": {}
-    },
-    "featured_collections_Y6jGhz": {
       "disabled": false,
       "settings": {},
       "blocks": {}
