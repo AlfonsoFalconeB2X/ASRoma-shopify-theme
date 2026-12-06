@@ -14,6 +14,12 @@
     "announcement_bar_McT9Bq": {
       "type": "announcement-bar",
       "blocks": {
+        "message_cxYN7R": {
+          "type": "message",
+          "settings": {
+            "text": "<a href=\"/collections/peanuts-x-as-roma\" title=\"Collezione Peanuts x AS Roma\">New in Peanuts X AS Roma 🔥</a>&nbsp;"
+          }
+        },
         "message_6HJche": {
           "type": "message",
           "settings": {
@@ -24,13 +30,6 @@
           "type": "message",
           "settings": {
             "text": "<a href=\"/collections/idee-regalo\" title=\"Idee regalo\">Natale Idee regalo 🎁</a>"
-          }
-        },
-        "message_cxYN7R": {
-          "type": "message",
-          "disabled": true,
-          "settings": {
-            "text": "<a href=\"/collections/maglie-2026-27-autografate\" title=\"Maglie 2026/27 Autografate\">&nbsp;MAGLIE AUTOGRAFATE 26/27 🔥</a>&nbsp;"
           }
         },
         "message_F8NQaN": {
@@ -49,9 +48,9 @@
         }
       },
       "block_order": [
+        "message_cxYN7R",
         "message_6HJche",
         "message_YMzxbQ",
-        "message_cxYN7R",
         "message_F8NQaN",
         "message_PqTtHr"
       ],
