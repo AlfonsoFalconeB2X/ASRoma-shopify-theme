@@ -124,8 +124,16 @@
     },
     "featured_collections_Y6jGhz": {
       "disabled": false,
-      "settings": {},
-      "blocks": {}
+      "settings": {
+        "main_title": "&nbsp;Novità - Peanuts X AS Roma&nbsp;"
+      },
+      "blocks": {
+        "collection_9aTprW": {
+          "settings": {
+            "link_position": "bottom"
+          }
+        }
+      }
     },
     "image_with_text_overlay_xT6TV": {
       "settings": {},
