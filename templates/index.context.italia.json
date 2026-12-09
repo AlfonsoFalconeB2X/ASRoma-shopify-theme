@@ -52,13 +52,29 @@
         "image_r7gbFB"
       ]
     },
-    "featured_collections_c4HQey": {
+    "featured_collections_Y6jGhz": {
       "disabled": false,
-      "settings": {},
+      "settings": {
+        "main_title": "&nbsp;Novità - Peanuts X AS Roma&nbsp;"
+      },
+      "blocks": {
+        "collection_9aTprW": {
+          "settings": {
+            "link_position": "bottom"
+          }
+        }
+      }
+    },
+    "image_with_text_overlay_789TTQ": {
+      "disabled": false,
+      "settings": {
+        "enable_image_link": true,
+        "image_link": "shopify://collections/kit-gara-away"
+      },
       "blocks": {}
     },
-    "featured_collections_XtrEzn": {
-      "disabled": true,
+    "featured_collections_c4HQey": {
+      "disabled": false,
       "settings": {},
       "blocks": {}
     },
@@ -122,19 +138,6 @@
         }
       }
     },
-    "featured_collections_Y6jGhz": {
-      "disabled": false,
-      "settings": {
-        "main_title": "&nbsp;Novità - Peanuts X AS Roma&nbsp;"
-      },
-      "blocks": {
-        "collection_9aTprW": {
-          "settings": {
-            "link_position": "bottom"
-          }
-        }
-      }
-    },
     "image_with_text_overlay_xT6TV": {
       "settings": {},
       "blocks": {
@@ -169,14 +172,6 @@
     "featured_collections_PVHEUF": {
       "disabled": true,
       "settings": {},
-      "blocks": {}
-    },
-    "image_with_text_overlay_789TTQ": {
-      "disabled": false,
-      "settings": {
-        "enable_image_link": true,
-        "image_link": "shopify://collections/kit-gara-away"
-      },
       "blocks": {}
     },
     "image_with_text_overlay_BYy9Q7": {
@@ -258,11 +253,10 @@
   "order": [
     "slideshow",
     "featured_collections_Y6jGhz",
-    "image_with_text_overlay_789TTQ",
-    "featured_collections_c4HQey",
-    "featured_collections_XtrEzn",
     "image_with_text_overlay_DPXRU8",
     "react_product_selector_rjQCQY",
+    "image_with_text_overlay_789TTQ",
+    "featured_collections_c4HQey",
     "image_with_text_overlay_Rd3Jwz",
     "featured_collections_cYJfTj",
     "image_with_text_overlay_zCiiak",
