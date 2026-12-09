@@ -78,23 +78,6 @@
       "settings": {},
       "blocks": {}
     },
-    "image_with_text_overlay_DPXRU8": {
-      "disabled": false,
-      "settings": {
-        "image_size": "auto",
-        "image": "shopify://shop_images/2500x900_0973e712-1fe7-4828-9bdf-7efec88be27f.jpg",
-        "mobile_image": "shopify://shop_images/1200x1600_3b1234ef-661a-471f-ae21-bd68d3e352c3.jpg",
-        "enable_image_link": true,
-        "image_link": "shopify://collections/kit-gara-away"
-      },
-      "blocks": {
-        "button_WntLCN": {
-          "settings": {
-            "url": "shopify://collections/kit-gara-home"
-          }
-        }
-      }
-    },
     "react_product_selector_rjQCQY": {
       "disabled": false,
       "settings": {},
@@ -253,7 +236,6 @@
   "order": [
     "slideshow",
     "featured_collections_Y6jGhz",
-    "image_with_text_overlay_DPXRU8",
     "react_product_selector_rjQCQY",
     "image_with_text_overlay_789TTQ",
     "featured_collections_c4HQey",
