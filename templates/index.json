@@ -612,7 +612,7 @@
           "type": "button",
           "settings": {
             "style": "outline",
-            "text": "Scopri la collezione Champions League",
+            "text": "Scopri la collezione ASR Core Shield",
             "url": "shopify://collections/fleece-as-roma",
             "button_style": "link",
             "button_variant": "secondary"
