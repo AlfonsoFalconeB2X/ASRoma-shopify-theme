@@ -229,7 +229,7 @@
             "link_url": "shopify://collections/peanuts-x-as-roma",
             "link_text": "Scopri Novità - Peanuts X AS Roma",
             "link_type": "primary",
-            "link_position": "top",
+            "link_position": "bottom",
             "show_icon": true
           }
         }
