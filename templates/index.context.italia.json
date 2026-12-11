@@ -65,6 +65,11 @@
         }
       }
     },
+    "react_product_selector_rjQCQY": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {}
+    },
     "image_with_text_overlay_789TTQ": {
       "disabled": false,
       "settings": {
@@ -78,7 +83,12 @@
       "settings": {},
       "blocks": {}
     },
-    "react_product_selector_rjQCQY": {
+    "image_with_text_overlay_e7VyVW": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {}
+    },
+    "featured_collections_PVHEUF": {
       "disabled": false,
       "settings": {},
       "blocks": {}
@@ -121,42 +131,6 @@
         }
       }
     },
-    "image_with_text_overlay_xT6TV": {
-      "settings": {},
-      "blocks": {
-        "button_D3UzVk": {
-          "settings": {
-            "text": "Scopri la Infant Collection",
-            "url": "shopify://collections/infant-as-roma"
-          }
-        }
-      }
-    },
-    "featured_collections_iCxrqc": {
-      "settings": {},
-      "blocks": {
-        "collection_wBAg4q": {
-          "settings": {
-            "link_text": "Scopri la Infant Collection"
-          }
-        }
-      }
-    },
-    "image_with_text_overlay_yBCyrj": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
-    },
-    "image_with_text_overlay_e7VyVW": {
-      "disabled": false,
-      "settings": {},
-      "blocks": {}
-    },
-    "featured_collections_PVHEUF": {
-      "disabled": false,
-      "settings": {},
-      "blocks": {}
-    },
     "image_with_text_overlay_BYy9Q7": {
       "disabled": false,
       "settings": {
@@ -183,6 +157,32 @@
           }
         }
       }
+    },
+    "image_with_text_overlay_xT6TV": {
+      "settings": {},
+      "blocks": {
+        "button_D3UzVk": {
+          "settings": {
+            "text": "Scopri la Infant Collection",
+            "url": "shopify://collections/infant-as-roma"
+          }
+        }
+      }
+    },
+    "featured_collections_iCxrqc": {
+      "settings": {},
+      "blocks": {
+        "collection_wBAg4q": {
+          "settings": {
+            "link_text": "Scopri la Infant Collection"
+          }
+        }
+      }
+    },
+    "image_with_text_overlay_yBCyrj": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
     },
     "featured_collections_ecqrJR": {
       "disabled": true,
@@ -257,6 +257,7 @@
     "image_with_text_overlay_Vp3dBY",
     "collection_list_LEqCw4",
     "collection_list_NVDbTz",
-    "featured_giftcard_AtRUhJ"
+    "featured_giftcard_AtRUhJ",
+    "image_with_text_overlay_QLXfgU"
   ]
 }
