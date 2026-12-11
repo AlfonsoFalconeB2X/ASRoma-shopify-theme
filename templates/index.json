@@ -599,6 +599,47 @@
         "style_olverlay": "gradient"
       }
     },
+    "image_with_text_overlay_QLXfgU": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "heading_Pti6Xx": {
+          "type": "heading",
+          "settings": {
+            "text": ""
+          }
+        },
+        "button_kx6zTY": {
+          "type": "button",
+          "settings": {
+            "style": "outline",
+            "text": "Scopri la collezione Champions League",
+            "url": "shopify://collections/uefa-champions-league-selection",
+            "button_style": "link",
+            "button_variant": "secondary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_Pti6Xx",
+        "button_kx6zTY"
+      ],
+      "name": "BANNER Fleece",
+      "settings": {
+        "image_size": "auto",
+        "image": "shopify://shop_images/2500x900_slider-fleece-as-roma.jpg",
+        "mobile_image": "shopify://shop_images/1200x1600_slider-fleece-as-roma.jpg",
+        "enable_image_link": true,
+        "image_link": "shopify://collections/fleece-as-roma",
+        "allow_transparent_header": false,
+        "reveal_on_scroll": true,
+        "remove_vertical_spacing": false,
+        "content_width": "xs",
+        "mobile_text_position": "place-self-end-center text-center",
+        "desktop_text_position": "sm:place-self-end-center sm:text-center",
+        "overlay_bg": true,
+        "style_olverlay": "gradient"
+      }
+    },
     "featured_collections_zw9Azr": {
       "type": "featured-collections",
       "blocks": {
@@ -1269,6 +1310,7 @@
     "image_with_text_overlay_BYy9Q7",
     "featured_collections_MFpNjj",
     "image_with_text_overlay_zCiiak",
+    "image_with_text_overlay_QLXfgU",
     "featured_collections_zw9Azr",
     "image_with_text_overlay_yBCyrj",
     "featured_collections_cYJfTj",
