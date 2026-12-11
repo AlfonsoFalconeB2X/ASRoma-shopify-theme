@@ -224,7 +224,7 @@
           "type": "collection",
           "settings": {
             "collection": "peanuts-x-as-roma",
-            "products_count": 8,
+            "products_count": 4,
             "title": "",
             "link_url": "shopify://collections/peanuts-x-as-roma",
             "link_text": "Scopri Novità - Peanuts X AS Roma",
@@ -232,25 +232,10 @@
             "link_position": "top",
             "show_icon": true
           }
-        },
-        "collection_NebMcg": {
-          "type": "collection",
-          "disabled": true,
-          "settings": {
-            "collection": "kit-gara-home",
-            "products_count": 15,
-            "title": "",
-            "link_url": "shopify://collections/kit-gara-home",
-            "link_text": "Scopri Home Kit 26/27",
-            "link_type": "primary",
-            "link_position": "bottom",
-            "show_icon": true
-          }
         }
       },
       "block_order": [
-        "collection_9aTprW",
-        "collection_NebMcg"
+        "collection_9aTprW"
       ],
       "name": "Novità -Peanuts X AS Roma",
       "settings": {
