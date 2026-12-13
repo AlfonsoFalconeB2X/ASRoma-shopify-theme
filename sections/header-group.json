@@ -209,7 +209,7 @@
         "mega_menu_qibbKF": {
           "type": "mega_menu",
           "settings": {
-            "menu_item": "Promozioni",
+            "menu_item": "Outlet",
             "content_position": "start",
             "collections_header_image_height": 160,
             "show_collections_header_image_on_mobile": false,
@@ -226,7 +226,7 @@
           "type": "mega_menu",
           "name": "Promozioni",
           "settings": {
-            "menu_item": "Promozioni",
+            "menu_item": "Outlet",
             "content_position": "start",
             "collections_header_image_height": 160,
             "show_collections_header_image_on_mobile": false,
