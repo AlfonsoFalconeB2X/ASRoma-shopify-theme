@@ -18,14 +18,14 @@
         "cycle_speed": 6
       },
       "blocks": {
+        "message_cxYN7R": {
+          "disabled": false,
+          "settings": {}
+        },
         "message_6HJche": {
           "settings": {
             "text": "🎁 Ordina entro il 17/12 e ricevi i tuoi regali per Natale.&nbsp;"
           }
-        },
-        "message_cxYN7R": {
-          "disabled": false,
-          "settings": {}
         },
         "message_PqTtHr": {
           "disabled": true,
@@ -65,7 +65,7 @@
         },
         "mega_menu_qibbKF": {
           "settings": {
-            "menu_item": "Promozioni"
+            "menu_item": "Outlet"
           }
         }
       },
