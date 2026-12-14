@@ -60,16 +60,6 @@
       "settings": {},
       "blocks": {}
     },
-    "featured_collections_cYJfTj": {
-      "disabled": false,
-      "settings": {},
-      "blocks": {
-        "collection_NMUj8U": {
-          "disabled": false,
-          "settings": {}
-        }
-      }
-    },
     "image_with_text_overlay_DPXRU8": {
       "disabled": false,
       "settings": {
@@ -94,6 +84,23 @@
       "settings": {},
       "blocks": {}
     },
+    "image_with_text_overlay_Rd3Jwz": {
+      "disabled": false,
+      "settings": {
+        "image_size": "auto"
+      },
+      "blocks": {}
+    },
+    "featured_collections_cYJfTj": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {
+        "collection_NMUj8U": {
+          "disabled": false,
+          "settings": {}
+        }
+      }
+    },
     "image_with_text_overlay_BYy9Q7": {
       "disabled": false,
       "settings": {},
@@ -115,11 +122,14 @@
         }
       }
     },
-    "image_with_text_overlay_Rd3Jwz": {
-      "disabled": false,
-      "settings": {
-        "image_size": "auto"
-      },
+    "featured_collections_iCxrqc": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "featured_collections_ecqrJR": {
+      "disabled": true,
+      "settings": {},
       "blocks": {}
     },
     "collection_list_NVDbTz": {
@@ -166,22 +176,13 @@
         "collection_JDzgdX",
         "collection_KX4H8q"
       ]
-    },
-    "featured_collections_ecqrJR": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
-    },
-    "featured_collections_iCxrqc": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
     }
   },
   "order": [
     "slideshow",
     "featured_collections_Y6jGhz",
     "image_with_text_overlay_QLXfgU",
+    "featured_collections_98MYaV",
     "image_with_text_overlay_DPXRU8",
     "react_product_selector_rjQCQY",
     "image_with_text_overlay_789TTQ",
