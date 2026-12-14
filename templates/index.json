@@ -662,11 +662,11 @@
         "collection_UdKbpF": {
           "type": "collection",
           "settings": {
-            "collection": "uefa-champions-league-selection",
+            "collection": "fleece-as-roma",
             "products_count": 15,
             "title": "",
-            "link_url": "shopify://collections/uefa-champions-league-selection",
-            "link_text": "Scopri la Champions League Collection",
+            "link_url": "shopify://collections/fleece-as-roma",
+            "link_text": "Scopri la  collezione ASR Core Shield",
             "link_type": "primary",
             "link_position": "bottom",
             "show_icon": true
@@ -684,7 +684,7 @@
         "products_per_row_mobile": "2",
         "products_per_row_desktop": 4,
         "content_position": "start",
-        "main_title": "ASR Core Shield Collection"
+        "main_title": "ASR Core Shield"
       }
     },
     "featured_collections_cYJfTj": {
