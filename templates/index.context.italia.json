@@ -60,7 +60,8 @@
       "blocks": {
         "collection_9aTprW": {
           "settings": {
-            "link_position": "bottom"
+            "link_position": "bottom",
+            "link_text": "Scopri Peanuts X AS Roma"
           }
         }
       },
@@ -182,11 +183,6 @@
         }
       }
     },
-    "image_with_text_overlay_yBCyrj": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
-    },
     "featured_collections_ecqrJR": {
       "disabled": true,
       "settings": {},
@@ -256,7 +252,6 @@
     "featured_collections_MFpNjj",
     "image_with_text_overlay_xT6TV",
     "featured_collections_iCxrqc",
-    "image_with_text_overlay_yBCyrj",
     "featured_collections_ecqrJR",
     "image_with_text_overlay_Vp3dBY",
     "collection_list_LEqCw4",
