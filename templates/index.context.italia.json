@@ -60,8 +60,8 @@
       "blocks": {
         "collection_9aTprW": {
           "settings": {
-            "link_position": "bottom",
-            "link_text": "Scopri Peanuts X AS Roma"
+            "link_text": "Scopri Peanuts X AS Roma",
+            "link_position": "bottom"
           }
         }
       },
@@ -236,6 +236,7 @@
     "slideshow",
     "featured_collections_Y6jGhz",
     "image_with_text_overlay_QLXfgU",
+    "featured_collections_98MYaV",
     "image_with_text_overlay_DPXRU8",
     "react_product_selector_rjQCQY",
     "image_with_text_overlay_789TTQ",
