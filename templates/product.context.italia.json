@@ -37,7 +37,7 @@
           "disabled": true,
           "name": "Liquid - Centenario",
           "settings": {
-            "liquid": "{% if request.locale.iso_code == 'it' %}🎁Ordina entro il 17 dicembre e riceverai i tuoi acquisti in tempo per Natale!🎁. {% elsif request.locale.iso_code == 'en' %} 🎁Order by 17 December and receive your purchases in time for Christmas!🎁. {% endif %}"
+            "liquid": "<div style=\"background-color: #ffedc2; border: 1px solid #dba42f; color: #8e001c; padding: 12px 16px; border-radius: 4px; margin: 15px 0; font-size: 14px; line-height: 1.4; text-align: center;\">{% if request.locale.iso_code == 'it' %}🎁Ordina entro il 17 dicembre e riceverai i tuoi acquisti in tempo per Natale!🎁. {% elsif request.locale.iso_code == 'en' %} 🎁Order by 17 December and receive your purchases in time for Christmas!🎁. {% endif %}</div>"
           }
         },
         "liquid_j98AX": {
