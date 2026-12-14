@@ -27,8 +27,8 @@
         },
         "liquid_JEH7T": {
           "type": "liquid",
+          "disabled": true,
           "name": "Liquid - Consegna Entro Natale",
-          "disabled": false,
           "settings": {
             "liquid": "{% assign deadline = '2026-12-17 23:59:59 +0100' | date: '%s' %}\n{% assign now_ts = 'now' | date: '%s' %}\n\n{% if now_ts <= deadline %}\n  <div class=\"xmas-delivery-banner\">\n    {% case request.locale.iso_code %}\n      {% when 'it' %}\n        🎁 Ordina entro il 17 dicembre e riceverai i tuoi acquisti in tempo per Natale! 🎁\n      {% else %}\n        🎁 Order by 17 December and receive your purchases in time for Christmas! 🎁\n    {% endcase %}\n  </div>\n{% endif %}"
           }
