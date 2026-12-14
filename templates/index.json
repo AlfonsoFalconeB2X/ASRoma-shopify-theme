@@ -656,45 +656,35 @@
         "main_title": "Champions League Collection"
       }
     },
-    "image_with_text_overlay_yBCyrj": {
-      "type": "image-with-text-overlay",
+    "featured_collections_98MYaV": {
+      "type": "featured-collections",
       "blocks": {
-        "heading_7WERj4": {
-          "type": "heading",
+        "collection_UdKbpF": {
+          "type": "collection",
           "settings": {
-            "text": ""
-          }
-        },
-        "button_XRiF7J": {
-          "type": "button",
-          "settings": {
-            "style": "outline",
-            "text": "",
-            "url": "shopify://collections/idee-regalo",
-            "button_style": "link",
-            "button_variant": "secondary"
+            "collection": "uefa-champions-league-selection",
+            "products_count": 15,
+            "title": "",
+            "link_url": "shopify://collections/uefa-champions-league-selection",
+            "link_text": "Scopri la Champions League Collection",
+            "link_type": "primary",
+            "link_position": "bottom",
+            "show_icon": true
           }
         }
       },
       "block_order": [
-        "heading_7WERj4",
-        "button_XRiF7J"
+        "collection_UdKbpF"
       ],
-      "name": "BANNER CHRISTMAS THE ORIGINAL",
+      "name": "Carousel ASR Fleece",
       "settings": {
-        "image_size": "auto",
-        "image": "shopify://shop_images/2500x900-slider-christmas-the-original-logo.jpg",
-        "mobile_image": "shopify://shop_images/1100x1500-slider-christmas-the-original.webp",
-        "enable_image_link": true,
-        "image_link": "shopify://collections/idee-regalo",
-        "allow_transparent_header": false,
-        "reveal_on_scroll": true,
-        "remove_vertical_spacing": false,
-        "content_width": "xs",
-        "mobile_text_position": "place-self-end-center text-center",
-        "desktop_text_position": "sm:place-self-end-center sm:text-center",
-        "overlay_bg": true,
-        "style_olverlay": "gradient"
+        "separate_section_with_border": false,
+        "hide_product_information": false,
+        "stack_products": false,
+        "products_per_row_mobile": "2",
+        "products_per_row_desktop": 4,
+        "content_position": "start",
+        "main_title": "Champions League Collection"
       }
     },
     "featured_collections_cYJfTj": {
@@ -1297,7 +1287,7 @@
     "image_with_text_overlay_zCiiak",
     "image_with_text_overlay_QLXfgU",
     "featured_collections_zw9Azr",
-    "image_with_text_overlay_yBCyrj",
+    "featured_collections_98MYaV",
     "featured_collections_cYJfTj",
     "image_with_text_overlay_Rd3Jwz",
     "featured_collections_ecqrJR",
