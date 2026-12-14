@@ -92,7 +92,7 @@
           "type": "liquid",
           "name": "Liquid - Consegna Entro Natale",
           "settings": {
-            "liquid": "{% assign deadline = '2026-12-17 23:59:59 +0100' | date: '%s' %}\n{% assign now_ts = 'now' | date: '%s' %}\n\n{% if now_ts <= deadline %}\n  <div class=\"xmas-delivery-banner\">\n    {% case request.locale.iso_code %}\n      {% when 'it' %}\n        🎁 Ordina entro il 17 dicembre e riceverai i tuoi acquisti in tempo per Natale! 🎁\n      {% else %}\n        🎁 Order by 17 December and you’ll receive your purchases in time for Christmas! 🎁\n    {% endcase %}\n  </div>\n{% endif %}"
+            "liquid": "<p>{% if product.tags contains '' %}</p>\n<div style=\"background-color: #ffedc2; border: 1px solid #dba42f; color: #8e001c; padding: 12px 16px; border-radius: 4px; margin: 15px 0; font-size: 14px; line-height: 1.4; text-align: center;\">{% if request.locale.iso_code == 'it' %}🎁Ordina entro il 17 dicembre e riceverai i tuoi acquisti in tempo per Natale!🎁. {% elsif request.locale.iso_code == 'en' %} 🎁Order by 17 December and receive your purchases in time for Christmas!🎁. {% endif %}</div>\n<p>{% endif %}</p>"
           }
         },
         "liquid_V3WXgC": {
