@@ -12,23 +12,23 @@
     "slideshow": {
       "type": "slideshow",
       "blocks": {
-        "image_y3FKaw": {
+        "image_UqYwdb": {
           "type": "image",
-          "name": "Black Friday",
+          "name": "ASR Core Shield - Fleece",
           "settings": {
-            "start_date": "2026-11-27 23:56",
-            "end_date": "2026-11-29 19:58",
-            "image": "shopify://shop_images/2500x900-slider-black-friday-eng.jpg",
-            "mobile_image": "shopify://shop_images/1200x1600-slider-black-friday-ENG.jpg",
+            "start_date": "",
+            "end_date": "",
+            "image": "shopify://shop_images/2500x900_slider-fleece-as-roma.jpg",
+            "mobile_image": "shopify://shop_images/1200x1600_slider-fleece-as-roma.jpg",
             "subheading": "",
             "subheading_size": "Headline-4",
             "subheading_weight": "Regular",
             "title": "",
-            "mobile_text_position": "place-self-end-start text-start",
-            "desktop_text_position": "sm:place-self-end-start sm:text-start",
+            "mobile_text_position": "place-self-end-center text-center",
+            "desktop_text_position": "sm:place-self-end-center sm:text-center",
             "content_max_width": 780,
             "button_1_text": "",
-            "button_1_link": "shopify://collections/black-friday-as-roma",
+            "button_1_link": "shopify://collections/peanuts-x-as-roma",
             "button_1_style": "solid",
             "button_1_variant": "primary",
             "button_2_text": "",
@@ -39,37 +39,7 @@
             "background_opacity": 50,
             "text_color": "#ffffff",
             "border_color": "",
-            "gradient_overlay": "linear-gradient(180deg, rgba(54, 54, 54, 0.2), rgba(4, 4, 4, 0.65) 100%)"
-          }
-        },
-        "image_FV3U6m": {
-          "type": "image",
-          "name": "Black Friday",
-          "settings": {
-            "start_date": "2026-11-29 19:55",
-            "end_date": "2026-11-30 23:58",
-            "image": "shopify://shop_images/2500x900-slider-black-friday-HOME-jersey-ita.jpg",
-            "mobile_image": "shopify://shop_images/1200x1600-slider-black-friday-home-jersey_ITA.jpg",
-            "subheading": "",
-            "subheading_size": "Headline-4",
-            "subheading_weight": "Regular",
-            "title": "",
-            "mobile_text_position": "place-self-end-start text-start",
-            "desktop_text_position": "sm:place-self-end-start sm:text-start",
-            "content_max_width": 780,
-            "button_1_text": "",
-            "button_1_link": "shopify://collections/black-friday-as-roma",
-            "button_1_style": "solid",
-            "button_1_variant": "primary",
-            "button_2_text": "",
-            "button_2_link": "",
-            "button_2_style": "outline",
-            "button_2_variant": "secondary",
-            "background": "",
-            "background_opacity": 50,
-            "text_color": "#ffffff",
-            "border_color": "",
-            "gradient_overlay": "linear-gradient(180deg, rgba(54, 54, 54, 0.2), rgba(4, 4, 4, 0.65) 100%)"
+            "gradient_overlay": "linear-gradient(180deg, rgba(NaN, NaN, NaN, 0), rgba(4, 4, 4, 0.65) 100%)"
           }
         },
         "image_jFwRbg": {
@@ -106,6 +76,7 @@
         "image_J3t83i": {
           "type": "image",
           "name": "Peanuts X AS Roma",
+          "disabled": true,
           "settings": {
             "start_date": "",
             "end_date": "",
@@ -197,8 +168,7 @@
         }
       },
       "block_order": [
-        "image_y3FKaw",
-        "image_FV3U6m",
+        "image_UqYwdb",
         "image_jFwRbg",
         "image_J3t83i",
         "image_F63Mzh",
