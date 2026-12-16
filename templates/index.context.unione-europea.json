@@ -48,11 +48,6 @@
         "image_r7gbFB"
       ]
     },
-    "featured_collections_Y6jGhz": {
-      "disabled": false,
-      "settings": {},
-      "blocks": {}
-    },
     "image_with_text_overlay_DPXRU8": {
       "disabled": false,
       "settings": {
@@ -173,7 +168,6 @@
   },
   "order": [
     "slideshow",
-    "featured_collections_Y6jGhz",
     "image_with_text_overlay_QLXfgU",
     "featured_collections_98MYaV",
     "image_with_text_overlay_DPXRU8",
