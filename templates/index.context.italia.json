@@ -14,7 +14,7 @@
   "parent": "index.json",
   "sections": {
     "featured_collections_Y6jGhz": {
-      "disabled": false,
+      "disabled": true,
       "settings": {
         "main_title": "&nbsp;Novità - Peanuts X AS Roma&nbsp;"
       },
@@ -236,6 +236,7 @@
     "featured_collections_98MYaV",
     "featured_collections_Y6jGhz",
     "image_with_text_overlay_QLXfgU",
+    "featured_giftcard_AtRUhJ",
     "image_with_text_overlay_DPXRU8",
     "react_product_selector_rjQCQY",
     "image_with_text_overlay_789TTQ",
@@ -255,7 +256,6 @@
     "featured_collections_ecqrJR",
     "image_with_text_overlay_Vp3dBY",
     "collection_list_LEqCw4",
-    "collection_list_NVDbTz",
-    "featured_giftcard_AtRUhJ"
+    "collection_list_NVDbTz"
   ]
 }
