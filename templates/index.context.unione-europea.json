@@ -121,7 +121,7 @@
       }
     },
     "featured_collections_iCxrqc": {
-      "disabled": true,
+      "disabled": false,
       "settings": {},
       "blocks": {}
     },
@@ -178,6 +178,7 @@
   },
   "order": [
     "slideshow",
+    "featured_collections_iCxrqc",
     "image_with_text_overlay_wQG487",
     "image_with_text_overlay_QLXfgU",
     "featured_collections_98MYaV",
@@ -197,7 +198,6 @@
     "image_with_text_overlay_BYy9Q7",
     "featured_collections_MFpNjj",
     "image_with_text_overlay_xT6TV",
-    "featured_collections_iCxrqc",
     "featured_collections_ecqrJR",
     "collection_list_NVDbTz",
     "image_with_text_overlay_Vp3dBY",
