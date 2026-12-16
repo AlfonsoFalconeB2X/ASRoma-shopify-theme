@@ -163,13 +163,7 @@
     "featured_collections_iCxrqc": {
       "disabled": false,
       "settings": {},
-      "blocks": {
-        "collection_wBAg4q": {
-          "settings": {
-            "link_text": ""
-          }
-        }
-      }
+      "blocks": {}
     },
     "featured_collections_ecqrJR": {
       "disabled": true,
