@@ -817,11 +817,11 @@
         "collection_wBAg4q": {
           "type": "collection",
           "settings": {
-            "collection": "infant-as-roma",
+            "collection": "peanuts-x-as-roma",
             "products_count": 16,
             "title": "",
-            "link_url": "shopify://collections/infant-as-roma",
-            "link_text": "Scopri la Infant Collection",
+            "link_url": "shopify://collections/peanuts-x-as-roma",
+            "link_text": "Scopri la collezione Peanuts x AS Roma",
             "link_type": "primary",
             "link_position": "bottom",
             "show_icon": true
