@@ -196,7 +196,7 @@
       "settings": {},
       "blocks": {
         "image_J3t83i": {
-          "disabled": false,
+          "disabled": true,
           "settings": {}
         },
         "image_jFwRbg": {
@@ -224,13 +224,18 @@
         "image_F63Mzh",
         "image_r7gbFB"
       ]
+    },
+    "image_with_text_overlay_QLXfgU": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
     }
   },
   "order": [
     "slideshow",
+    "featured_collections_98MYaV",
     "featured_collections_Y6jGhz",
     "image_with_text_overlay_QLXfgU",
-    "featured_collections_98MYaV",
     "image_with_text_overlay_DPXRU8",
     "react_product_selector_rjQCQY",
     "image_with_text_overlay_789TTQ",
