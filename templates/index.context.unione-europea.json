@@ -13,6 +13,11 @@
   },
   "parent": "index.json",
   "sections": {
+    "image_with_text_overlay_QLXfgU": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
     "image_with_text_overlay_DPXRU8": {
       "disabled": false,
       "settings": {
@@ -159,16 +164,12 @@
         }
       },
       "block_order": [
+        "image_UqYwdb",
         "image_J3t83i",
         "image_jFwRbg",
         "image_F63Mzh",
         "image_r7gbFB"
       ]
-    },
-    "image_with_text_overlay_QLXfgU": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
     }
   },
   "order": [
