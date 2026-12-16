@@ -13,21 +13,6 @@
   },
   "parent": "header-group.json",
   "sections": {
-    "announcement_bar_McT9Bq": {
-      "settings": {
-        "cycle_speed": 6
-      },
-      "blocks": {
-        "message_PqTtHr": {
-          "disabled": true,
-          "settings": {}
-        }
-      },
-      "block_order": [
-        "message_PqTtHr",
-        "message_F8NQaN"
-      ]
-    },
     "header": {
       "settings": {
         "menu": "main-menu-saldi"
@@ -68,6 +53,23 @@
         "mega_menu_dC8ThN",
         "mega_menu_qibbKF",
         "mega_menu_gtPjg9"
+      ]
+    },
+    "announcement_bar_McT9Bq": {
+      "settings": {
+        "cycle_speed": 6
+      },
+      "blocks": {
+        "message_PqTtHr": {
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "message_C3RTzf",
+        "message_wMX44m",
+        "message_PqTtHr",
+        "message_F8NQaN"
       ]
     }
   }
