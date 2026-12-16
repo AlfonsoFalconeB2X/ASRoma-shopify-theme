@@ -14,12 +14,6 @@
     "announcement_bar_McT9Bq": {
       "type": "announcement-bar",
       "blocks": {
-        "message_YMzxbQ": {
-          "type": "message",
-          "settings": {
-            "text": "<a href=\"/collections/idee-regalo\" title=\"Idee regalo\">Natale Idee regalo 🎁</a>"
-          }
-        },
         "message_F8NQaN": {
           "type": "message",
           "disabled": true,
@@ -36,7 +30,6 @@
         }
       },
       "block_order": [
-        "message_YMzxbQ",
         "message_F8NQaN",
         "message_PqTtHr"
       ],
