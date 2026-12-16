@@ -16,11 +16,6 @@
     "slideshow": {
       "settings": {},
       "blocks": {
-        "image_FV3U6m": {
-          "settings": {
-            "start_date": "2026-11-29 19:55"
-          }
-        },
         "image_J3t83i": {
           "disabled": false,
           "settings": {}
@@ -44,8 +39,6 @@
         }
       },
       "block_order": [
-        "image_FV3U6m",
-        "image_y3FKaw",
         "image_J3t83i",
         "image_jFwRbg",
         "image_F63Mzh",
