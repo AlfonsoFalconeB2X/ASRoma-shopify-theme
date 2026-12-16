@@ -259,6 +259,47 @@
         "style_olverlay": "gradient"
       }
     },
+    "image_with_text_overlay_wQG487": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "heading_aAegCK": {
+          "type": "heading",
+          "settings": {
+            "text": ""
+          }
+        },
+        "button_MEtNgE": {
+          "type": "button",
+          "settings": {
+            "style": "outline",
+            "text": "ADIDAS ORIGINALS 26/27",
+            "url": "shopify://collections/adidas-originals-as-roma",
+            "button_style": "link",
+            "button_variant": "secondary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_aAegCK",
+        "button_MEtNgE"
+      ],
+      "name": "BANNER Peanuts x AS ROma",
+      "settings": {
+        "image_size": "auto",
+        "image": "shopify://shop_images/2500x900_slider_peanuts.webp",
+        "mobile_image": "shopify://shop_images/1200x1600_slider_peanuts.webp",
+        "enable_image_link": false,
+        "image_link": "",
+        "allow_transparent_header": false,
+        "reveal_on_scroll": true,
+        "remove_vertical_spacing": false,
+        "content_width": "xs",
+        "mobile_text_position": "place-self-end-center text-center",
+        "desktop_text_position": "sm:place-self-end-center sm:text-center",
+        "overlay_bg": true,
+        "style_olverlay": "gradient"
+      }
+    },
     "featured_collections_c4HQey": {
       "type": "featured-collections",
       "blocks": {
@@ -1215,6 +1256,7 @@
     "slideshow",
     "featured_collections_PVHEUF",
     "image_with_text_overlay_789TTQ",
+    "image_with_text_overlay_wQG487",
     "featured_collections_c4HQey",
     "image_with_text_overlay_DPXRU8",
     "react_product_selector_rjQCQY",
