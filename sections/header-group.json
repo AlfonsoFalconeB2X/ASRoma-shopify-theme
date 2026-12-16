@@ -14,16 +14,16 @@
     "announcement_bar_McT9Bq": {
       "type": "announcement-bar",
       "blocks": {
-        "message_wMX44m": {
-          "type": "message",
-          "settings": {
-            "text": "<a href=\"/collections/fleece-as-roma\" title=\"Fleece AS Roma\">Scopri la nuova ASR Core Shield</a>"
-          }
-        },
         "message_C3RTzf": {
           "type": "message",
           "settings": {
             "text": "<a href=\"https://store.asroma.com/products/gift-card-as-roma\" title=\"https://store.asroma.com/products/gift-card-as-roma\">Regala la Gift Card AS Roma 🎁</a>"
+          }
+        },
+        "message_wMX44m": {
+          "type": "message",
+          "settings": {
+            "text": "<a href=\"/collections/fleece-as-roma\" title=\"Fleece AS Roma\">Scopri la nuova ASR Core Shield</a>"
           }
         },
         "message_F8NQaN": {
@@ -42,8 +42,8 @@
         }
       },
       "block_order": [
-        "message_wMX44m",
         "message_C3RTzf",
+        "message_wMX44m",
         "message_F8NQaN",
         "message_PqTtHr"
       ],
