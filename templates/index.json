@@ -187,37 +187,6 @@
         "controls_color": "#ffffff"
       }
     },
-    "featured_collections_Y6jGhz": {
-      "type": "featured-collections",
-      "blocks": {
-        "collection_9aTprW": {
-          "type": "collection",
-          "settings": {
-            "collection": "peanuts-x-as-roma",
-            "products_count": 4,
-            "title": "",
-            "link_url": "shopify://collections/peanuts-x-as-roma",
-            "link_text": "Scopri Novità - Peanuts X AS Roma",
-            "link_type": "primary",
-            "link_position": "bottom",
-            "show_icon": true
-          }
-        }
-      },
-      "block_order": [
-        "collection_9aTprW"
-      ],
-      "name": "Carousel Peanuts X AS Roma",
-      "settings": {
-        "separate_section_with_border": false,
-        "hide_product_information": false,
-        "stack_products": false,
-        "products_per_row_mobile": "2",
-        "products_per_row_desktop": 4,
-        "content_position": "start",
-        "main_title": "Novità - Peanuts x AS Roma&nbsp;"
-      }
-    },
     "featured_collections_PVHEUF": {
       "type": "featured-collections",
       "blocks": {
@@ -1244,7 +1213,6 @@
   },
   "order": [
     "slideshow",
-    "featured_collections_Y6jGhz",
     "featured_collections_PVHEUF",
     "image_with_text_overlay_789TTQ",
     "featured_collections_c4HQey",
