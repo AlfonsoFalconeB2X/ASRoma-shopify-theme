@@ -16,6 +16,10 @@
     "slideshow": {
       "settings": {},
       "blocks": {
+        "image_UqYwdb": {
+          "disabled": true,
+          "settings": {}
+        },
         "image_J3t83i": {
           "disabled": false,
           "settings": {}
@@ -36,10 +40,6 @@
           "settings": {
             "gradient_overlay": "linear-gradient(180deg, rgba(NaN, NaN, NaN, 0), rgba(4, 4, 4, 0.65) 100%)"
           }
-        },
-        "image_UqYwdb": {
-          "disabled": true,
-          "settings": {}
         }
       },
       "block_order": [
@@ -161,12 +161,12 @@
       }
     },
     "featured_collections_iCxrqc": {
-      "disabled": true,
+      "disabled": false,
       "settings": {},
       "blocks": {
         "collection_wBAg4q": {
           "settings": {
-            "link_text": "Scopri la Infant Collection"
+            "link_text": ""
           }
         }
       }
@@ -227,6 +227,7 @@
   },
   "order": [
     "slideshow",
+    "featured_collections_iCxrqc",
     "image_with_text_overlay_QLXfgU",
     "featured_collections_98MYaV",
     "image_with_text_overlay_wQG487",
@@ -246,7 +247,6 @@
     "image_with_text_overlay_BYy9Q7",
     "featured_collections_MFpNjj",
     "image_with_text_overlay_xT6TV",
-    "featured_collections_iCxrqc",
     "featured_collections_ecqrJR",
     "image_with_text_overlay_Vp3dBY",
     "collection_list_LEqCw4",
