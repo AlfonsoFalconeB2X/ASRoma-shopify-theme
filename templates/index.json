@@ -464,8 +464,8 @@
           "type": "button",
           "settings": {
             "style": "outline",
-            "text": "Scopri le giacche AS Roma",
-            "url": "shopify://collections/carousel-giacche-e-kway",
+            "text": "Scopri le maglie Retro AS Roma",
+            "url": "shopify://collections/collection-uomo-maglie-retro",
             "button_style": "link",
             "button_variant": "secondary"
           }
