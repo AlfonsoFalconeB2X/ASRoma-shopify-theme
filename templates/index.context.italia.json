@@ -136,13 +136,7 @@
       "settings": {
         "content_width": "xs"
       },
-      "blocks": {
-        "button_pYNKTt": {
-          "settings": {
-            "url": "shopify://collections/carousel-giacche-e-accessori"
-          }
-        }
-      }
+      "blocks": {}
     },
     "featured_collections_MFpNjj": {
       "disabled": false,
