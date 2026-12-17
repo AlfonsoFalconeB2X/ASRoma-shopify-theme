@@ -498,11 +498,11 @@
         "collection_bRtXRz": {
           "type": "collection",
           "settings": {
-            "collection": "carousel-giacche-e-kway",
+            "collection": "collection-uomo-maglie-retro",
             "products_count": 15,
             "title": "",
-            "link_url": "shopify://collections/carousel-giacche-e-kway",
-            "link_text": "Scopri le giacche AS Roma",
+            "link_url": "shopify://collections/collection-uomo-maglie-retro",
+            "link_text": "Scopri le Maglie Retro AS Roma",
             "link_type": "primary",
             "link_position": "bottom",
             "show_icon": true
@@ -520,7 +520,7 @@
         "products_per_row_mobile": "2",
         "products_per_row_desktop": 4,
         "content_position": "start",
-        "main_title": "Collezione Maglie Retro"
+        "main_title": "Maglie Retro"
       }
     },
     "image_with_text_overlay_zCiiak": {
