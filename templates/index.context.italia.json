@@ -50,8 +50,18 @@
         "image_r7gbFB"
       ]
     },
+    "featured_collections_iCxrqc": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {}
+    },
     "image_with_text_overlay_QLXfgU": {
       "disabled": false,
+      "settings": {},
+      "blocks": {}
+    },
+    "image_with_text_overlay_wQG487": {
+      "disabled": true,
       "settings": {},
       "blocks": {}
     },
@@ -129,7 +139,6 @@
       "blocks": {
         "button_pYNKTt": {
           "settings": {
-            "text": "Scopri le giacche e accessori AS Roma",
             "url": "shopify://collections/carousel-giacche-e-accessori"
           }
         }
@@ -137,9 +146,7 @@
     },
     "featured_collections_MFpNjj": {
       "disabled": false,
-      "settings": {
-        "main_title": "Collezione Invernale"
-      },
+      "settings": {},
       "blocks": {
         "collection_bRtXRz": {
           "settings": {
@@ -159,11 +166,6 @@
           }
         }
       }
-    },
-    "featured_collections_iCxrqc": {
-      "disabled": false,
-      "settings": {},
-      "blocks": {}
     },
     "featured_collections_ecqrJR": {
       "disabled": true,
@@ -212,11 +214,6 @@
         "product_TaxE3p",
         "product_YgqD4k"
       ]
-    },
-    "image_with_text_overlay_wQG487": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
     }
   },
   "order": [
