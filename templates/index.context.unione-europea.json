@@ -22,7 +22,7 @@
           "settings": {}
         },
         "image_J3t83i": {
-          "disabled": false,
+          "disabled": true,
           "settings": {
             "end_date": ""
           }
@@ -32,7 +32,7 @@
           "settings": {}
         },
         "image_F63Mzh": {
-          "disabled": true,
+          "disabled": false,
           "settings": {
             "end_date": "2026-10-06 08:56",
             "image": "shopify://shop_images/3200x1200-slider-as-roma-home-kit-26-27.webp"
@@ -52,6 +52,22 @@
         "image_F63Mzh",
         "image_r7gbFB"
       ]
+    },
+    "featured_collections_iCxrqc": {
+      "disabled": false,
+      "settings": {
+        "main_title": "&nbsp;Home Kit 26/27&nbsp;"
+      },
+      "blocks": {
+        "collection_wBAg4q": {
+          "settings": {
+            "link_url": "shopify://collections/kit-gara-home",
+            "link_text": "Scopri Home Kit 26/27",
+            "collection": "kit-gara-home"
+          }
+        }
+      },
+      "name": "Carousel Home kit"
     },
     "image_with_text_overlay_QLXfgU": {
       "disabled": false,
@@ -119,11 +135,6 @@
           }
         }
       }
-    },
-    "featured_collections_iCxrqc": {
-      "disabled": false,
-      "settings": {},
-      "blocks": {}
     },
     "featured_collections_ecqrJR": {
       "disabled": true,
