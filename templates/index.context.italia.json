@@ -31,7 +31,7 @@
         "image_F63Mzh": {
           "disabled": false,
           "settings": {
-            "end_date": "",
+            "end_date": "2026-11-26 23:59",
             "image": "shopify://shop_images/3200x1200-slider-as-roma-home-kit-26-27.webp"
           }
         },
@@ -49,6 +49,11 @@
         "image_F63Mzh",
         "image_r7gbFB"
       ]
+    },
+    "featured_collections_PVHEUF": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {}
     },
     "featured_collections_iCxrqc": {
       "disabled": true,
@@ -93,11 +98,6 @@
       "settings": {},
       "blocks": {}
     },
-    "featured_collections_PVHEUF": {
-      "disabled": false,
-      "settings": {},
-      "blocks": {}
-    },
     "image_with_text_overlay_Rd3Jwz": {
       "disabled": false,
       "settings": {
@@ -115,13 +115,14 @@
         "stack_products": false,
         "products_per_row_mobile": "2",
         "content_position": "start",
-        "main_title": "Idee Regalo Natale"
+        "main_title": "Idee Regalo"
       },
       "blocks": {
         "collection_NMUj8U": {
           "disabled": false,
           "settings": {
-            "products_count": 26
+            "products_count": 26,
+            "link_text": "Scopri le Idee Regalo"
           }
         }
       }
@@ -218,11 +219,11 @@
   "order": [
     "slideshow",
     "featured_collections_PVHEUF",
+    "featured_giftcard_AtRUhJ",
     "featured_collections_iCxrqc",
     "image_with_text_overlay_QLXfgU",
     "featured_collections_98MYaV",
     "image_with_text_overlay_wQG487",
-    "featured_giftcard_AtRUhJ",
     "image_with_text_overlay_DPXRU8",
     "react_product_selector_rjQCQY",
     "image_with_text_overlay_789TTQ",
