@@ -145,7 +145,7 @@
       "blocks": {}
     },
     "featured_collections_MFpNjj": {
-      "disabled": false,
+      "disabled": true,
       "settings": {},
       "blocks": {
         "collection_bRtXRz": {
