@@ -61,9 +61,9 @@
       "blocks": {
         "collection_wBAg4q": {
           "settings": {
+            "collection": "kit-gara-home",
             "link_url": "shopify://collections/kit-gara-home",
-            "link_text": "Scopri Home Kit 26/27",
-            "collection": "kit-gara-home"
+            "link_text": "Scopri Home Kit 26/27"
           }
         }
       },
@@ -75,7 +75,7 @@
       "blocks": {}
     },
     "image_with_text_overlay_DPXRU8": {
-      "disabled": false,
+      "disabled": true,
       "settings": {
         "image_size": "lg",
         "enable_image_link": true,
@@ -84,22 +84,22 @@
       "blocks": {}
     },
     "react_product_selector_rjQCQY": {
-      "disabled": false,
+      "disabled": true,
       "settings": {},
       "blocks": {}
     },
     "image_with_text_overlay_789TTQ": {
-      "disabled": false,
+      "disabled": true,
       "settings": {},
       "blocks": {}
     },
     "featured_collections_c4HQey": {
-      "disabled": false,
+      "disabled": true,
       "settings": {},
       "blocks": {}
     },
     "image_with_text_overlay_Rd3Jwz": {
-      "disabled": false,
+      "disabled": true,
       "settings": {
         "image_size": "auto"
       },
@@ -107,11 +107,15 @@
     },
     "featured_collections_cYJfTj": {
       "disabled": false,
-      "settings": {},
+      "settings": {
+        "main_title": "Idee regalo"
+      },
       "blocks": {
         "collection_NMUj8U": {
           "disabled": false,
-          "settings": {}
+          "settings": {
+            "link_text": "Scopri le Idee Regalo"
+          }
         }
       }
     },
@@ -121,20 +125,26 @@
       "blocks": {}
     },
     "featured_collections_MFpNjj": {
-      "disabled": false,
+      "disabled": true,
       "settings": {},
       "blocks": {}
     },
     "image_with_text_overlay_xT6TV": {
-      "disabled": true,
-      "settings": {},
+      "disabled": false,
+      "settings": {
+        "image": "shopify://shop_images/2500x900-slider-box-aeterna-gin-il-rituale-new.webp",
+        "mobile_image": "shopify://shop_images/1200x1600-slider-box-aeterna-gin-il-rituale-new.webp",
+        "image_link": "shopify://collections/idee-regalo"
+      },
       "blocks": {
         "button_D3UzVk": {
           "settings": {
-            "url": "shopify://collections/infant-as-roma"
+            "url": "shopify://collections/idee-regalo",
+            "text": ""
           }
         }
-      }
+      },
+      "name": "Gin X AS Roma"
     },
     "featured_collections_ecqrJR": {
       "disabled": true,
@@ -173,27 +183,61 @@
         "collection_bHVJHc": {
           "disabled": true,
           "settings": {}
+        },
+        "collection_6y7Fti": {
+          "disabled": true,
+          "settings": {}
+        },
+        "collection_KX4H8q": {
+          "settings": {
+            "image": "shopify://shop_images/1500x1500-elvis-lives-felpa-1.webp",
+            "button_link": "shopify://collections/abbigliamento-uomo",
+            "title": "Felpe"
+          }
         }
       },
       "block_order": [
         "collection_BjakaA",
         "collection_6y7Fti",
-        "collection_mBTU8A",
         "collection_QfNrUV",
+        "collection_mBTU8A",
+        "collection_KX4H8q",
         "collection_C6WYpH",
         "collection_bHVJHc",
-        "collection_JDzgdX",
-        "collection_KX4H8q"
+        "collection_JDzgdX"
       ]
+    },
+    "image_with_text_overlay_e7VyVW": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "featured_collections_PVHEUF": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "image_with_text_overlay_j8nrRg": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "featured_collections_jdaTBY": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
     }
   },
   "order": [
     "slideshow",
     "featured_collections_iCxrqc",
+    "featured_giftcard_AtRUhJ",
+    "image_with_text_overlay_xT6TV",
+    "featured_collections_cYJfTj",
     "image_with_text_overlay_wQG487",
+    "image_with_text_overlay_BYy9Q7",
     "image_with_text_overlay_QLXfgU",
     "featured_collections_98MYaV",
-    "featured_giftcard_AtRUhJ",
     "image_with_text_overlay_DPXRU8",
     "react_product_selector_rjQCQY",
     "image_with_text_overlay_789TTQ",
@@ -203,12 +247,9 @@
     "image_with_text_overlay_j8nrRg",
     "featured_collections_jdaTBY",
     "image_with_text_overlay_Rd3Jwz",
-    "featured_collections_cYJfTj",
     "image_with_text_overlay_zCiiak",
     "featured_collections_zw9Azr",
-    "image_with_text_overlay_BYy9Q7",
     "featured_collections_MFpNjj",
-    "image_with_text_overlay_xT6TV",
     "featured_collections_ecqrJR",
     "collection_list_NVDbTz",
     "image_with_text_overlay_Vp3dBY",
