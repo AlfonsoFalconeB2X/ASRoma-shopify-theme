@@ -156,8 +156,12 @@
       }
     },
     "image_with_text_overlay_xT6TV": {
-      "disabled": true,
-      "settings": {},
+      "disabled": false,
+      "settings": {
+        "image": "shopify://shop_images/2500x900-slider-box-aeterna-gin-il-rituale-new.webp",
+        "mobile_image": "shopify://shop_images/1200x1600-slider-box-aeterna-gin-il-rituale-new.webp",
+        "image_link": "shopify://collections/idee-regalo"
+      },
       "blocks": {
         "button_D3UzVk": {
           "settings": {
@@ -165,7 +169,8 @@
             "url": "shopify://collections/infant-as-roma"
           }
         }
-      }
+      },
+      "name": "Gin X AS Roma"
     },
     "featured_collections_ecqrJR": {
       "disabled": true,
@@ -175,12 +180,6 @@
     "collection_list_LEqCw4": {
       "settings": {},
       "blocks": {
-        "collection_bHVJHc": {
-          "disabled": false,
-          "settings": {
-            "button_link": "shopify://products/aeterna-gin-70-cl-as-roma"
-          }
-        },
         "collection_mBTU8A": {
           "disabled": false,
           "settings": {}
@@ -190,6 +189,12 @@
           "settings": {
             "image": "shopify://shop_images/1500x1500-elvis-lives-felpa-1.webp",
             "overlay_position": "bottom"
+          }
+        },
+        "collection_bHVJHc": {
+          "disabled": false,
+          "settings": {
+            "button_link": "shopify://products/aeterna-gin-70-cl-as-roma"
           }
         },
         "collection_KX4H8q": {
@@ -246,6 +251,7 @@
     "featured_collections_PVHEUF",
     "featured_giftcard_AtRUhJ",
     "featured_collections_iCxrqc",
+    "image_with_text_overlay_xT6TV",
     "featured_collections_cYJfTj",
     "image_with_text_overlay_wQG487",
     "image_with_text_overlay_BYy9Q7",
@@ -262,7 +268,6 @@
     "image_with_text_overlay_zCiiak",
     "featured_collections_zw9Azr",
     "featured_collections_MFpNjj",
-    "image_with_text_overlay_xT6TV",
     "featured_collections_ecqrJR",
     "image_with_text_overlay_Vp3dBY",
     "collection_list_LEqCw4",
