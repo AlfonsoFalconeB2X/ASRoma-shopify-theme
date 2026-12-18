@@ -283,13 +283,13 @@
         "heading_aAegCK",
         "button_MEtNgE"
       ],
-      "name": "BANNER Peanuts x AS ROma",
+      "name": "BANNER Gin x AS ROma",
       "settings": {
         "image_size": "auto",
-        "image": "shopify://shop_images/2500x900_slider_peanuts.webp",
-        "mobile_image": "shopify://shop_images/1200x1600_slider_peanuts.webp",
+        "image": "shopify://shop_images/2500x900-slider-box-aeterna-gin-il-rituale-new.webp",
+        "mobile_image": "shopify://shop_images/1200x1600-slider-box-aeterna-gin-il-rituale-new.webp",
         "enable_image_link": true,
-        "image_link": "shopify://collections/peanuts-x-as-roma",
+        "image_link": "shopify://collections/carousel-idee-regalo",
         "allow_transparent_header": false,
         "reveal_on_scroll": true,
         "remove_vertical_spacing": false,
