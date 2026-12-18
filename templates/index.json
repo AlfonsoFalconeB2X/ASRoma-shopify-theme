@@ -15,6 +15,7 @@
         "image_UqYwdb": {
           "type": "image",
           "name": "ASR Core Shield - Fleece",
+          "disabled": true,
           "settings": {
             "start_date": "",
             "end_date": "",
@@ -107,7 +108,6 @@
         "image_F63Mzh": {
           "type": "image",
           "name": "Home Kit 26/27",
-          "disabled": true,
           "settings": {
             "start_date": "2026-11-30 23:59",
             "end_date": "",
@@ -193,11 +193,11 @@
         "collection_ktF6HJ": {
           "type": "collection",
           "settings": {
-            "collection": "kit-gara-away",
+            "collection": "kit-gara-home",
             "products_count": 15,
             "title": "",
-            "link_url": "shopify://collections/kit-gara-away",
-            "link_text": "Scopri Away Kit 26/27",
+            "link_url": "shopify://collections/kit-gara-home",
+            "link_text": "Scopri Home Kit 26/27",
             "link_type": "primary",
             "link_position": "bottom",
             "show_icon": true
@@ -207,7 +207,7 @@
       "block_order": [
         "collection_ktF6HJ"
       ],
-      "name": "Carousel Away 26/27",
+      "name": "Carousel Home 26/27",
       "settings": {
         "separate_section_with_border": false,
         "hide_product_information": false,
@@ -215,7 +215,7 @@
         "products_per_row_mobile": "2",
         "products_per_row_desktop": 4,
         "content_position": "start",
-        "main_title": "Away Kit 26/27"
+        "main_title": "Home Kit 26/27"
       }
     },
     "image_with_text_overlay_789TTQ": {
