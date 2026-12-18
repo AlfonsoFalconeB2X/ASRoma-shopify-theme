@@ -71,17 +71,17 @@
       "blocks": {}
     },
     "image_with_text_overlay_wQG487": {
-      "disabled": true,
+      "disabled": false,
       "settings": {},
       "blocks": {}
     },
     "react_product_selector_rjQCQY": {
-      "disabled": false,
+      "disabled": true,
       "settings": {},
       "blocks": {}
     },
     "image_with_text_overlay_789TTQ": {
-      "disabled": false,
+      "disabled": true,
       "settings": {
         "enable_image_link": true,
         "image_link": "shopify://collections/kit-gara-away"
@@ -89,17 +89,17 @@
       "blocks": {}
     },
     "featured_collections_c4HQey": {
-      "disabled": false,
+      "disabled": true,
       "settings": {},
       "blocks": {}
     },
     "image_with_text_overlay_e7VyVW": {
-      "disabled": false,
+      "disabled": true,
       "settings": {},
       "blocks": {}
     },
     "image_with_text_overlay_Rd3Jwz": {
-      "disabled": false,
+      "disabled": true,
       "settings": {
         "image_size": "auto",
         "image": "shopify://shop_images/2500x900_Medaglia_ASRoma.jpg",
@@ -177,7 +177,9 @@
       "blocks": {
         "collection_bHVJHc": {
           "disabled": false,
-          "settings": {}
+          "settings": {
+            "button_link": "shopify://products/aeterna-gin-70-cl-as-roma"
+          }
         },
         "collection_mBTU8A": {
           "disabled": false,
@@ -189,15 +191,23 @@
             "image": "shopify://shop_images/1500x1500-elvis-lives-felpa-1.webp",
             "overlay_position": "bottom"
           }
+        },
+        "collection_KX4H8q": {
+          "disabled": true,
+          "settings": {}
+        },
+        "collection_6y7Fti": {
+          "disabled": true,
+          "settings": {}
         }
       },
       "block_order": [
         "collection_BjakaA",
+        "collection_QfNrUV",
+        "collection_mBTU8A",
+        "collection_TNTgYJ",
         "collection_bHVJHc",
         "collection_KX4H8q",
-        "collection_mBTU8A",
-        "collection_QfNrUV",
-        "collection_TNTgYJ",
         "collection_6y7Fti",
         "collection_C6WYpH",
         "collection_JDzgdX"
@@ -214,6 +224,21 @@
         "product_TaxE3p",
         "product_YgqD4k"
       ]
+    },
+    "image_with_text_overlay_DPXRU8": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "image_with_text_overlay_j8nrRg": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "featured_collections_jdaTBY": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
     }
   },
   "order": [
@@ -221,9 +246,11 @@
     "featured_collections_PVHEUF",
     "featured_giftcard_AtRUhJ",
     "featured_collections_iCxrqc",
+    "featured_collections_cYJfTj",
+    "image_with_text_overlay_wQG487",
+    "image_with_text_overlay_BYy9Q7",
     "image_with_text_overlay_QLXfgU",
     "featured_collections_98MYaV",
-    "image_with_text_overlay_wQG487",
     "image_with_text_overlay_DPXRU8",
     "react_product_selector_rjQCQY",
     "image_with_text_overlay_789TTQ",
@@ -232,10 +259,8 @@
     "image_with_text_overlay_j8nrRg",
     "featured_collections_jdaTBY",
     "image_with_text_overlay_Rd3Jwz",
-    "featured_collections_cYJfTj",
     "image_with_text_overlay_zCiiak",
     "featured_collections_zw9Azr",
-    "image_with_text_overlay_BYy9Q7",
     "featured_collections_MFpNjj",
     "image_with_text_overlay_xT6TV",
     "featured_collections_ecqrJR",
