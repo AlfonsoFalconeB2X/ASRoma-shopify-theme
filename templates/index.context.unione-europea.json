@@ -34,7 +34,7 @@
         "image_F63Mzh": {
           "disabled": false,
           "settings": {
-            "end_date": "2026-10-06 08:56",
+            "end_date": "",
             "image": "shopify://shop_images/3200x1200-slider-as-roma-home-kit-26-27.webp"
           }
         },
@@ -139,8 +139,8 @@
       "blocks": {
         "button_D3UzVk": {
           "settings": {
-            "url": "shopify://collections/idee-regalo",
-            "text": ""
+            "text": "",
+            "url": "shopify://collections/idee-regalo"
           }
         }
       },
@@ -176,24 +176,24 @@
     "collection_list_LEqCw4": {
       "settings": {},
       "blocks": {
-        "collection_mBTU8A": {
-          "disabled": false,
-          "settings": {}
-        },
-        "collection_bHVJHc": {
-          "disabled": true,
-          "settings": {}
-        },
         "collection_6y7Fti": {
           "disabled": true,
+          "settings": {}
+        },
+        "collection_mBTU8A": {
+          "disabled": false,
           "settings": {}
         },
         "collection_KX4H8q": {
           "settings": {
             "image": "shopify://shop_images/1500x1500-elvis-lives-felpa-1.webp",
-            "button_link": "shopify://collections/abbigliamento-uomo",
-            "title": "Felpe"
+            "title": "Felpe",
+            "button_link": "shopify://collections/abbigliamento-uomo"
           }
+        },
+        "collection_bHVJHc": {
+          "disabled": true,
+          "settings": {}
         }
       },
       "block_order": [
