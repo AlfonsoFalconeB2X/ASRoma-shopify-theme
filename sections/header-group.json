@@ -22,6 +22,7 @@
         },
         "message_wMX44m": {
           "type": "message",
+          "disabled": true,
           "settings": {
             "text": "<a href=\"/collections/fleece-as-roma\" title=\"Fleece AS Roma\">Scopri la nuova ASR Core Shield</a>"
           }
