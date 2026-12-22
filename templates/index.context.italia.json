@@ -17,7 +17,7 @@
       "settings": {},
       "blocks": {
         "image_UqYwdb": {
-          "disabled": true,
+          "disabled": false,
           "settings": {}
         },
         "image_J3t83i": {
@@ -29,7 +29,7 @@
           "settings": {}
         },
         "image_F63Mzh": {
-          "disabled": false,
+          "disabled": true,
           "settings": {
             "end_date": "",
             "image": "shopify://shop_images/3200x1200-slider-as-roma-home-kit-26-27.webp"
@@ -51,7 +51,7 @@
       ]
     },
     "featured_collections_PVHEUF": {
-      "disabled": false,
+      "disabled": true,
       "settings": {},
       "blocks": {}
     },
@@ -62,96 +62,6 @@
         "collection_wBAg4q": {
           "disabled": true,
           "settings": {}
-        }
-      }
-    },
-    "image_with_text_overlay_QLXfgU": {
-      "disabled": false,
-      "settings": {},
-      "blocks": {}
-    },
-    "image_with_text_overlay_wQG487": {
-      "disabled": false,
-      "settings": {},
-      "blocks": {}
-    },
-    "react_product_selector_rjQCQY": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
-    },
-    "image_with_text_overlay_789TTQ": {
-      "disabled": true,
-      "settings": {
-        "enable_image_link": true,
-        "image_link": "shopify://collections/kit-gara-away"
-      },
-      "blocks": {}
-    },
-    "featured_collections_c4HQey": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
-    },
-    "image_with_text_overlay_e7VyVW": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
-    },
-    "image_with_text_overlay_Rd3Jwz": {
-      "disabled": true,
-      "settings": {
-        "image_size": "auto",
-        "image": "shopify://shop_images/2500x900_Medaglia_ASRoma.jpg",
-        "mobile_image": "shopify://shop_images/1100x1500_Slider_Medaglia_ASRoma.jpg",
-        "enable_image_link": true,
-        "image_link": "shopify://products/medaglia-celebrativa-ufficiale-as-roma-2026-27-argento-925-32-mm"
-      },
-      "blocks": {}
-    },
-    "featured_collections_cYJfTj": {
-      "disabled": false,
-      "settings": {
-        "stack_products": false,
-        "products_per_row_mobile": "2",
-        "content_position": "start",
-        "main_title": "Idee Regalo"
-      },
-      "blocks": {
-        "collection_NMUj8U": {
-          "disabled": false,
-          "settings": {
-            "products_count": 26,
-            "link_text": "Scopri le Idee Regalo"
-          }
-        }
-      }
-    },
-    "image_with_text_overlay_zCiiak": {
-      "settings": {},
-      "blocks": {
-        "button_TNXfKK": {
-          "settings": {
-            "text": ""
-          }
-        }
-      }
-    },
-    "image_with_text_overlay_BYy9Q7": {
-      "disabled": false,
-      "settings": {
-        "content_width": "xs"
-      },
-      "blocks": {}
-    },
-    "featured_collections_MFpNjj": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {
-        "collection_bRtXRz": {
-          "settings": {
-            "products_count": 16
-          }
         }
       }
     },
@@ -171,6 +81,116 @@
         }
       },
       "name": "Gin X AS Roma"
+    },
+    "featured_collections_cYJfTj": {
+      "disabled": false,
+      "settings": {
+        "stack_products": false,
+        "products_per_row_mobile": "2",
+        "content_position": "start",
+        "main_title": "Idee Regalo"
+      },
+      "blocks": {
+        "collection_NMUj8U": {
+          "disabled": false,
+          "settings": {
+            "products_count": 26,
+            "link_text": "Scopri le Idee Regalo"
+          }
+        }
+      }
+    },
+    "image_with_text_overlay_wQG487": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {}
+    },
+    "image_with_text_overlay_BYy9Q7": {
+      "disabled": false,
+      "settings": {
+        "content_width": "xs"
+      },
+      "blocks": {}
+    },
+    "image_with_text_overlay_QLXfgU": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "image_with_text_overlay_DPXRU8": {
+      "disabled": false,
+      "settings": {
+        "image": "shopify://shop_images/2500x900_0973e712-1fe7-4828-9bdf-7efec88be27f.jpg",
+        "mobile_image": "shopify://shop_images/1200x1600_3b1234ef-661a-471f-ae21-bd68d3e352c3.jpg"
+      },
+      "blocks": {}
+    },
+    "react_product_selector_rjQCQY": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {}
+    },
+    "image_with_text_overlay_789TTQ": {
+      "disabled": false,
+      "settings": {
+        "enable_image_link": true,
+        "image_link": "shopify://collections/kit-gara-away"
+      },
+      "blocks": {}
+    },
+    "featured_collections_c4HQey": {
+      "disabled": false,
+      "settings": {
+        "main_title": "Adidas Originals 26/27"
+      },
+      "blocks": {}
+    },
+    "image_with_text_overlay_e7VyVW": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "image_with_text_overlay_j8nrRg": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "featured_collections_jdaTBY": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "image_with_text_overlay_Rd3Jwz": {
+      "disabled": true,
+      "settings": {
+        "image_size": "auto",
+        "image": "shopify://shop_images/2500x900_Medaglia_ASRoma.jpg",
+        "mobile_image": "shopify://shop_images/1100x1500_Slider_Medaglia_ASRoma.jpg",
+        "enable_image_link": true,
+        "image_link": "shopify://products/medaglia-celebrativa-ufficiale-as-roma-2026-27-argento-925-32-mm"
+      },
+      "blocks": {}
+    },
+    "image_with_text_overlay_zCiiak": {
+      "settings": {},
+      "blocks": {
+        "button_TNXfKK": {
+          "settings": {
+            "text": ""
+          }
+        }
+      }
+    },
+    "featured_collections_MFpNjj": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {
+        "collection_bRtXRz": {
+          "settings": {
+            "products_count": 16
+          }
+        }
+      }
     },
     "featured_collections_ecqrJR": {
       "disabled": true,
@@ -230,17 +250,7 @@
         "product_YgqD4k"
       ]
     },
-    "image_with_text_overlay_DPXRU8": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
-    },
-    "image_with_text_overlay_j8nrRg": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
-    },
-    "featured_collections_jdaTBY": {
+    "image_with_text_overlay_Vp3dBY": {
       "disabled": true,
       "settings": {},
       "blocks": {}
@@ -249,26 +259,26 @@
   "order": [
     "slideshow",
     "featured_collections_PVHEUF",
+    "featured_collections_98MYaV",
     "featured_giftcard_AtRUhJ",
     "featured_collections_iCxrqc",
     "image_with_text_overlay_xT6TV",
     "featured_collections_cYJfTj",
-    "image_with_text_overlay_wQG487",
     "image_with_text_overlay_BYy9Q7",
-    "image_with_text_overlay_QLXfgU",
-    "featured_collections_98MYaV",
-    "image_with_text_overlay_DPXRU8",
-    "react_product_selector_rjQCQY",
     "image_with_text_overlay_789TTQ",
     "featured_collections_c4HQey",
+    "image_with_text_overlay_QLXfgU",
+    "image_with_text_overlay_zCiiak",
+    "featured_collections_zw9Azr",
+    "image_with_text_overlay_DPXRU8",
     "image_with_text_overlay_e7VyVW",
     "image_with_text_overlay_j8nrRg",
     "featured_collections_jdaTBY",
     "image_with_text_overlay_Rd3Jwz",
-    "image_with_text_overlay_zCiiak",
-    "featured_collections_zw9Azr",
     "featured_collections_MFpNjj",
     "featured_collections_ecqrJR",
+    "react_product_selector_rjQCQY",
+    "image_with_text_overlay_wQG487",
     "image_with_text_overlay_Vp3dBY",
     "collection_list_LEqCw4",
     "collection_list_NVDbTz"
