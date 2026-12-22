@@ -44,7 +44,7 @@
           "type": "liquid",
           "name": "Ritardo spedizioni",
           "settings": {
-            "liquid": "{% if product.tags contains 'ship-delay' %}\n<div style=\"background-color: #ffedc2; border: 1px solid #dba42f; color: #8e001c; padding: 12px 16px; border-radius: 4px; margin: 15px 0; font-size: 14px; line-height: 1.4; text-align: center;\">{% if request.locale.iso_code == 'it' %}🚚 A&nbsp;causa dell'elevato numero di ordini che stiamo gestendo in questo periodo, le consegne potrebbero subire alcuni rallentamenti rispetto ai tempi standard 🚚. {% elsif request.locale.iso_code == 'en' %} 🚚 Due to the high volume of orders we are currently processing, deliveries may take slightly longer than usual 🚚. {% endif %}</div>\n{% endif %}"
+            "liquid": "{% if product.tags contains 'ship-delay' %}\n<div style=\"background-color: #ffedc2; border: 1px solid #dba42f; color: #8e001c; padding: 12px 16px; border-radius: 4px; margin: 15px 0; font-size: 14px; line-height: 1.4; text-align: center;\">{% if request.locale.iso_code == 'it' %}La consegna degli ordini contenenti prodotti personalizzati potrebbe subire alcuni ritardi nella spedizione. Ci scusiamo per il disagio.{% elsif request.locale.iso_code == 'en' %}Delivery of orders containing personalised products may be subject to some shipping delays. We apologise for any inconvenience.{% endif %}</div>\n{% endif %}"
           }
         },
         "separator": {
