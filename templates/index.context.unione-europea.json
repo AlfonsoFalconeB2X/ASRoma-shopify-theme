@@ -18,7 +18,7 @@
       "settings": {},
       "blocks": {
         "image_UqYwdb": {
-          "disabled": true,
+          "disabled": false,
           "settings": {}
         },
         "image_J3t83i": {
@@ -32,7 +32,7 @@
           "settings": {}
         },
         "image_F63Mzh": {
-          "disabled": false,
+          "disabled": true,
           "settings": {
             "end_date": "",
             "image": "shopify://shop_images/3200x1200-slider-as-roma-home-kit-26-27.webp"
@@ -54,7 +54,7 @@
       ]
     },
     "featured_collections_iCxrqc": {
-      "disabled": false,
+      "disabled": true,
       "settings": {
         "main_title": "&nbsp;Home Kit 26/27&nbsp;"
       },
@@ -69,41 +69,22 @@
       },
       "name": "Carousel Home kit"
     },
-    "image_with_text_overlay_QLXfgU": {
+    "image_with_text_overlay_xT6TV": {
       "disabled": false,
-      "settings": {},
-      "blocks": {}
-    },
-    "image_with_text_overlay_DPXRU8": {
-      "disabled": true,
       "settings": {
-        "image_size": "lg",
-        "enable_image_link": true,
-        "image_link": "shopify://collections/kit-gara-away"
+        "image": "shopify://shop_images/2500x900-slider-box-aeterna-gin-il-rituale-new.webp",
+        "mobile_image": "shopify://shop_images/1200x1600-slider-box-aeterna-gin-il-rituale-new.webp",
+        "image_link": "shopify://collections/idee-regalo"
       },
-      "blocks": {}
-    },
-    "react_product_selector_rjQCQY": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
-    },
-    "image_with_text_overlay_789TTQ": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
-    },
-    "featured_collections_c4HQey": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
-    },
-    "image_with_text_overlay_Rd3Jwz": {
-      "disabled": true,
-      "settings": {
-        "image_size": "auto"
+      "blocks": {
+        "button_D3UzVk": {
+          "settings": {
+            "text": "",
+            "url": "shopify://collections/idee-regalo"
+          }
+        }
       },
-      "blocks": {}
+      "name": "Gin X AS Roma"
     },
     "featured_collections_cYJfTj": {
       "disabled": false,
@@ -124,27 +105,68 @@
       "settings": {},
       "blocks": {}
     },
-    "featured_collections_MFpNjj": {
+    "image_with_text_overlay_QLXfgU": {
       "disabled": true,
       "settings": {},
       "blocks": {}
     },
-    "image_with_text_overlay_xT6TV": {
+    "image_with_text_overlay_DPXRU8": {
       "disabled": false,
       "settings": {
-        "image": "shopify://shop_images/2500x900-slider-box-aeterna-gin-il-rituale-new.webp",
-        "mobile_image": "shopify://shop_images/1200x1600-slider-box-aeterna-gin-il-rituale-new.webp",
-        "image_link": "shopify://collections/idee-regalo"
+        "image_size": "lg",
+        "enable_image_link": true,
+        "image_link": "shopify://collections/kit-gara-away",
+        "image": "shopify://shop_images/2500x900_0973e712-1fe7-4828-9bdf-7efec88be27f.jpg",
+        "mobile_image": "shopify://shop_images/1200x1600_3b1234ef-661a-471f-ae21-bd68d3e352c3.jpg"
       },
-      "blocks": {
-        "button_D3UzVk": {
-          "settings": {
-            "text": "",
-            "url": "shopify://collections/idee-regalo"
-          }
-        }
+      "blocks": {}
+    },
+    "react_product_selector_rjQCQY": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {}
+    },
+    "image_with_text_overlay_789TTQ": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {}
+    },
+    "featured_collections_c4HQey": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {}
+    },
+    "image_with_text_overlay_e7VyVW": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "featured_collections_PVHEUF": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "image_with_text_overlay_j8nrRg": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "featured_collections_jdaTBY": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "image_with_text_overlay_Rd3Jwz": {
+      "disabled": true,
+      "settings": {
+        "image_size": "auto"
       },
-      "name": "Gin X AS Roma"
+      "blocks": {}
+    },
+    "featured_collections_MFpNjj": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
     },
     "featured_collections_ecqrJR": {
       "disabled": true,
@@ -207,22 +229,7 @@
         "collection_JDzgdX"
       ]
     },
-    "image_with_text_overlay_e7VyVW": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
-    },
-    "featured_collections_PVHEUF": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
-    },
-    "image_with_text_overlay_j8nrRg": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
-    },
-    "featured_collections_jdaTBY": {
+    "image_with_text_overlay_Vp3dBY": {
       "disabled": true,
       "settings": {},
       "blocks": {}
@@ -231,17 +238,14 @@
   "order": [
     "slideshow",
     "featured_collections_iCxrqc",
+    "featured_collections_98MYaV",
     "featured_giftcard_AtRUhJ",
     "image_with_text_overlay_xT6TV",
     "featured_collections_cYJfTj",
-    "image_with_text_overlay_wQG487",
     "image_with_text_overlay_BYy9Q7",
-    "image_with_text_overlay_QLXfgU",
-    "featured_collections_98MYaV",
-    "image_with_text_overlay_DPXRU8",
-    "react_product_selector_rjQCQY",
     "image_with_text_overlay_789TTQ",
     "featured_collections_c4HQey",
+    "image_with_text_overlay_QLXfgU",
     "image_with_text_overlay_e7VyVW",
     "featured_collections_PVHEUF",
     "image_with_text_overlay_j8nrRg",
@@ -249,9 +253,12 @@
     "image_with_text_overlay_Rd3Jwz",
     "image_with_text_overlay_zCiiak",
     "featured_collections_zw9Azr",
+    "image_with_text_overlay_DPXRU8",
+    "react_product_selector_rjQCQY",
     "featured_collections_MFpNjj",
     "featured_collections_ecqrJR",
     "collection_list_NVDbTz",
+    "image_with_text_overlay_wQG487",
     "image_with_text_overlay_Vp3dBY",
     "collection_list_LEqCw4"
   ]
