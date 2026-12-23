@@ -135,6 +135,36 @@
             "gradient_overlay": ""
           }
         },
+        "image_XErMPn": {
+          "type": "image",
+          "name": "Dsquared2 x AS Roma",
+          "settings": {
+            "start_date": "2026-12-28 08:55",
+            "end_date": "",
+            "image": "shopify://shop_images/2500x900-slider-dsquared2-x-as-roma.webp",
+            "mobile_image": "shopify://shop_images/1200x1600-slider-dsquared2-x-as-roma-new.webp",
+            "subheading": "",
+            "subheading_size": "Headline-4",
+            "subheading_weight": "Regular",
+            "title": "",
+            "mobile_text_position": "place-self-center text-center",
+            "desktop_text_position": "sm:place-self-center sm:text-center",
+            "content_max_width": 780,
+            "button_1_text": "",
+            "button_1_link": "shopify://collections/dsquared2-x-as-roma",
+            "button_1_style": "solid",
+            "button_1_variant": "primary",
+            "button_2_text": "",
+            "button_2_link": "",
+            "button_2_style": "outline",
+            "button_2_variant": "secondary",
+            "background": "",
+            "background_opacity": 0,
+            "text_color": "#ffffff",
+            "border_color": "",
+            "gradient_overlay": ""
+          }
+        },
         "image_r7gbFB": {
           "type": "image",
           "name": "Away Kit 26/27",
@@ -172,6 +202,7 @@
         "image_jFwRbg",
         "image_J3t83i",
         "image_F63Mzh",
+        "image_XErMPn",
         "image_r7gbFB"
       ],
       "settings": {
