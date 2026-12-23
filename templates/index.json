@@ -811,37 +811,6 @@
         "style_olverlay": "gradient"
       }
     },
-    "featured_collections_iCxrqc": {
-      "type": "featured-collections",
-      "blocks": {
-        "collection_wBAg4q": {
-          "type": "collection",
-          "settings": {
-            "collection": "peanuts-x-as-roma",
-            "products_count": 16,
-            "title": "",
-            "link_url": "shopify://collections/peanuts-x-as-roma",
-            "link_text": "Scopri la collezione Peanuts x AS Roma",
-            "link_type": "primary",
-            "link_position": "bottom",
-            "show_icon": true
-          }
-        }
-      },
-      "block_order": [
-        "collection_wBAg4q"
-      ],
-      "name": "Carousel Peanuts",
-      "settings": {
-        "separate_section_with_border": false,
-        "hide_product_information": false,
-        "stack_products": false,
-        "products_per_row_mobile": "2",
-        "products_per_row_desktop": 4,
-        "content_position": "start",
-        "main_title": "Peanuts x AS Roma"
-      }
-    },
     "image_with_text_overlay_Vp3dBY": {
       "type": "image-with-text-overlay",
       "blocks": {
@@ -1272,7 +1241,6 @@
     "image_with_text_overlay_Rd3Jwz",
     "featured_collections_ecqrJR",
     "image_with_text_overlay_xT6TV",
-    "featured_collections_iCxrqc",
     "image_with_text_overlay_Vp3dBY",
     "collection_list_NVDbTz",
     "collection_list_LEqCw4",
