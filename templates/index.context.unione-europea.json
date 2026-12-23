@@ -89,27 +89,6 @@
       "settings": {},
       "blocks": {}
     },
-    "image_with_text_overlay_QLXfgU": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
-    },
-    "image_with_text_overlay_DPXRU8": {
-      "disabled": false,
-      "settings": {
-        "image_size": "lg",
-        "enable_image_link": true,
-        "image_link": "shopify://collections/kit-gara-away",
-        "image": "shopify://shop_images/2500x900_0973e712-1fe7-4828-9bdf-7efec88be27f.jpg",
-        "mobile_image": "shopify://shop_images/1200x1600_3b1234ef-661a-471f-ae21-bd68d3e352c3.jpg"
-      },
-      "blocks": {}
-    },
-    "react_product_selector_rjQCQY": {
-      "disabled": false,
-      "settings": {},
-      "blocks": {}
-    },
     "image_with_text_overlay_789TTQ": {
       "disabled": false,
       "settings": {},
@@ -117,6 +96,11 @@
     },
     "featured_collections_c4HQey": {
       "disabled": false,
+      "settings": {},
+      "blocks": {}
+    },
+    "image_with_text_overlay_QLXfgU": {
+      "disabled": true,
       "settings": {},
       "blocks": {}
     },
@@ -145,6 +129,22 @@
       "settings": {
         "image_size": "auto"
       },
+      "blocks": {}
+    },
+    "image_with_text_overlay_DPXRU8": {
+      "disabled": false,
+      "settings": {
+        "image_size": "lg",
+        "image": "shopify://shop_images/2500x900_0973e712-1fe7-4828-9bdf-7efec88be27f.jpg",
+        "mobile_image": "shopify://shop_images/1200x1600_3b1234ef-661a-471f-ae21-bd68d3e352c3.jpg",
+        "enable_image_link": true,
+        "image_link": "shopify://collections/kit-gara-away"
+      },
+      "blocks": {}
+    },
+    "react_product_selector_rjQCQY": {
+      "disabled": false,
+      "settings": {},
       "blocks": {}
     },
     "featured_collections_MFpNjj": {
@@ -179,6 +179,11 @@
         "product_YgqD4k"
       ]
     },
+    "image_with_text_overlay_Vp3dBY": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
     "collection_list_LEqCw4": {
       "settings": {},
       "blocks": {
@@ -212,11 +217,6 @@
         "collection_bHVJHc",
         "collection_JDzgdX"
       ]
-    },
-    "image_with_text_overlay_Vp3dBY": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
     }
   },
   "order": [
@@ -226,6 +226,7 @@
     "image_with_text_overlay_xT6TV",
     "featured_collections_cYJfTj",
     "image_with_text_overlay_BYy9Q7",
+    "collection_list_YAtmYw",
     "image_with_text_overlay_789TTQ",
     "featured_collections_c4HQey",
     "image_with_text_overlay_QLXfgU",
