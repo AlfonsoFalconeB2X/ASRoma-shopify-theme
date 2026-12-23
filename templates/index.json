@@ -975,14 +975,14 @@
         "banner_dz4hFG": {
           "type": "banner",
           "settings": {
-            "image": "shopify://shop_images/1500x1500-elvis-lives-felpa-1.webp",
+            "image": "shopify://shop_images/1500x1500-slider-copa-maglia-as-roma-1998-1999.jpg",
             "expand_banner": false,
             "content_position": "place-self-end-start text-start",
             "subheading": "",
-            "title": "Elvis Lives - Felpe",
+            "title": "Maglie Retro",
             "button_position": "start",
             "button_text": "SCOPRI",
-            "button_link": "shopify://collections/elvis-lives-x-as-roma-felpe",
+            "button_link": "shopify://collections/maglie-retro-as-roma",
             "button_style": "solid",
             "button_variant": "primary",
             "use_button_icon": false,
