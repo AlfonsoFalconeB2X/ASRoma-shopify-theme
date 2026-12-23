@@ -13,6 +13,44 @@
   },
   "parent": "index.json",
   "sections": {
+    "slideshow": {
+      "settings": {},
+      "blocks": {
+        "image_UqYwdb": {
+          "disabled": false,
+          "settings": {}
+        },
+        "image_J3t83i": {
+          "disabled": true,
+          "settings": {}
+        },
+        "image_jFwRbg": {
+          "disabled": true,
+          "settings": {}
+        },
+        "image_F63Mzh": {
+          "disabled": true,
+          "settings": {
+            "end_date": "",
+            "image": "shopify://shop_images/3200x1200-slider-as-roma-home-kit-26-27.webp"
+          }
+        },
+        "image_r7gbFB": {
+          "disabled": true,
+          "settings": {
+            "gradient_overlay": "linear-gradient(180deg, rgba(NaN, NaN, NaN, 0), rgba(4, 4, 4, 0.65) 100%)"
+          }
+        }
+      },
+      "block_order": [
+        "image_XErMPn",
+        "image_UqYwdb",
+        "image_J3t83i",
+        "image_jFwRbg",
+        "image_F63Mzh",
+        "image_r7gbFB"
+      ]
+    },
     "featured_collections_PVHEUF": {
       "disabled": true,
       "settings": {},
@@ -208,49 +246,29 @@
         "product_YgqD4k"
       ]
     },
-    "slideshow": {
+    "collection_list_YAtmYw": {
       "settings": {},
       "blocks": {
-        "image_UqYwdb": {
-          "disabled": false,
-          "settings": {}
-        },
-        "image_J3t83i": {
-          "disabled": true,
-          "settings": {}
-        },
-        "image_jFwRbg": {
-          "disabled": true,
-          "settings": {}
-        },
-        "image_F63Mzh": {
-          "disabled": true,
+        "banner_dz4hFG": {
           "settings": {
-            "end_date": "",
-            "image": "shopify://shop_images/3200x1200-slider-as-roma-home-kit-26-27.webp"
+            "button_link": "shopify://products/maglia-retro-home-as-roma-1998-99"
           }
         },
-        "image_r7gbFB": {
-          "disabled": true,
+        "product_Hi8nzg": {
           "settings": {
-            "gradient_overlay": "linear-gradient(180deg, rgba(NaN, NaN, NaN, 0), rgba(4, 4, 4, 0.65) 100%)"
+            "image": "shopify://shop_images/IT3871-model.jpg",
+            "button_link": "shopify://products/as-roma-maglia-home-93-adidas-originals-uomo",
+            "title": "1993"
           }
         }
-      },
-      "block_order": [
-        "image_XErMPn",
-        "image_UqYwdb",
-        "image_J3t83i",
-        "image_jFwRbg",
-        "image_F63Mzh",
-        "image_r7gbFB"
-      ]
+      }
     }
   },
   "order": [
     "slideshow",
     "featured_collections_PVHEUF",
     "featured_collections_98MYaV",
+    "image_with_text_overlay_wQG487",
     "featured_giftcard_AtRUhJ",
     "image_with_text_overlay_xT6TV",
     "featured_collections_cYJfTj",
@@ -269,7 +287,6 @@
     "featured_collections_MFpNjj",
     "featured_collections_ecqrJR",
     "react_product_selector_rjQCQY",
-    "image_with_text_overlay_wQG487",
     "image_with_text_overlay_Vp3dBY",
     "collection_list_LEqCw4",
     "collection_list_NVDbTz"
