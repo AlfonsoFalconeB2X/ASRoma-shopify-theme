@@ -969,6 +969,123 @@
         "content": ""
       }
     },
+    "collection_list_YAtmYw": {
+      "type": "collection-list",
+      "blocks": {
+        "banner_dz4hFG": {
+          "type": "banner",
+          "settings": {
+            "image": "shopify://shop_images/1500x1500-elvis-lives-felpa-1.webp",
+            "expand_banner": false,
+            "content_position": "place-self-end-start text-start",
+            "subheading": "",
+            "title": "Elvis Lives - Felpe",
+            "button_position": "start",
+            "button_text": "SCOPRI",
+            "button_link": "shopify://collections/elvis-lives-x-as-roma-felpe",
+            "button_style": "solid",
+            "button_variant": "primary",
+            "use_button_icon": false,
+            "overlay_position": "top"
+          }
+        },
+        "product_Hi8nzg": {
+          "type": "product",
+          "settings": {
+            "product": "",
+            "image": "shopify://shop_images/1500x1500-elvis-lives-neonati.webp",
+            "expand_product": false,
+            "content_position": "place-self-end-start text-start",
+            "subheading": "",
+            "title": "Neonato",
+            "button_position": "end",
+            "button_text": "",
+            "button_link": "shopify://collections/elvis-lives-x-as-roma-neonato",
+            "button_style": "solid",
+            "button_variant": "primary",
+            "add_icon_to_button": true,
+            "overlay_position": "top"
+          }
+        },
+        "product_BcrhJw": {
+          "type": "product",
+          "settings": {
+            "product": "",
+            "image": "shopify://shop_images/1500x1500-elvis-lives-tshirt-5.webp",
+            "expand_product": false,
+            "content_position": "place-self-end-start text-start",
+            "subheading": "",
+            "title": "T-shirt",
+            "button_position": "end",
+            "button_text": "",
+            "button_link": "shopify://collections/elvis-lives-x-as-roma-t-shirt",
+            "button_style": "solid",
+            "button_variant": "primary",
+            "add_icon_to_button": true,
+            "overlay_position": "top"
+          }
+        },
+        "product_GBcNwW": {
+          "type": "product",
+          "settings": {
+            "product": "",
+            "image": "shopify://shop_images/1500x1500-elvis-lives-piatti-grembiule.webp",
+            "expand_product": false,
+            "content_position": "place-self-end-start text-start",
+            "subheading": "",
+            "title": "Per la cucina",
+            "button_position": "end",
+            "button_text": "",
+            "button_link": "shopify://collections/elvis-lives-x-as-roma-cucina",
+            "button_style": "solid",
+            "button_variant": "primary",
+            "add_icon_to_button": true,
+            "overlay_position": "top"
+          }
+        },
+        "product_my4fR3": {
+          "type": "product",
+          "settings": {
+            "product": "sciarpa-elvis-lives-x-as-roma",
+            "image": "shopify://shop_images/1500x1500-elvis-lives-sciarpa.webp",
+            "expand_product": false,
+            "content_position": "place-self-end-start text-start",
+            "subheading": "",
+            "title": "Sciarpa",
+            "button_position": "end",
+            "button_text": "",
+            "button_link": "https://store.asroma.com/products/sciarpa-elvis-lives-x-as-roma",
+            "button_style": "solid",
+            "button_variant": "primary",
+            "add_icon_to_button": true,
+            "overlay_position": "top"
+          }
+        }
+      },
+      "block_order": [
+        "banner_dz4hFG",
+        "product_Hi8nzg",
+        "product_BcrhJw",
+        "product_GBcNwW",
+        "product_my4fR3"
+      ],
+      "disabled": true,
+      "name": "Collection - Maglie Retro",
+      "settings": {
+        "separate_section_with_border": false,
+        "image_size": "lg",
+        "show_text_outside": false,
+        "space_items": true,
+        "remove_container": true,
+        "stack_collections": false,
+        "collections_per_row_desktop": 2,
+        "stack_collections_mobile": false,
+        "collections_per_row_mobile": "1",
+        "subheading": "",
+        "title": "",
+        "content": ""
+      }
+    },
     "collection_list_LEqCw4": {
       "type": "collection-list",
       "blocks": {
@@ -1243,6 +1360,7 @@
     "image_with_text_overlay_xT6TV",
     "image_with_text_overlay_Vp3dBY",
     "collection_list_NVDbTz",
+    "collection_list_YAtmYw",
     "collection_list_LEqCw4",
     "featured_giftcard_AtRUhJ",
     "image_with_text_overlay_e7VyVW"

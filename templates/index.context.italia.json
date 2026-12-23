@@ -55,16 +55,6 @@
       "settings": {},
       "blocks": {}
     },
-    "featured_collections_iCxrqc": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {
-        "collection_wBAg4q": {
-          "disabled": true,
-          "settings": {}
-        }
-      }
-    },
     "image_with_text_overlay_xT6TV": {
       "disabled": false,
       "settings": {
@@ -261,7 +251,6 @@
     "featured_collections_PVHEUF",
     "featured_collections_98MYaV",
     "featured_giftcard_AtRUhJ",
-    "featured_collections_iCxrqc",
     "image_with_text_overlay_xT6TV",
     "featured_collections_cYJfTj",
     "image_with_text_overlay_BYy9Q7",

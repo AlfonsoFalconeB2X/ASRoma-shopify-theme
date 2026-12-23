@@ -53,22 +53,6 @@
         "image_r7gbFB"
       ]
     },
-    "featured_collections_iCxrqc": {
-      "disabled": true,
-      "settings": {
-        "main_title": "&nbsp;Home Kit 26/27&nbsp;"
-      },
-      "blocks": {
-        "collection_wBAg4q": {
-          "settings": {
-            "collection": "kit-gara-home",
-            "link_url": "shopify://collections/kit-gara-home",
-            "link_text": "Scopri Home Kit 26/27"
-          }
-        }
-      },
-      "name": "Carousel Home kit"
-    },
     "image_with_text_overlay_xT6TV": {
       "disabled": false,
       "settings": {
@@ -237,7 +221,6 @@
   },
   "order": [
     "slideshow",
-    "featured_collections_iCxrqc",
     "featured_collections_98MYaV",
     "featured_giftcard_AtRUhJ",
     "image_with_text_overlay_xT6TV",
