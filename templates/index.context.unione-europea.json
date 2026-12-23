@@ -217,11 +217,28 @@
         "collection_bHVJHc",
         "collection_JDzgdX"
       ]
+    },
+    "collection_list_YAtmYw": {
+      "settings": {},
+      "blocks": {
+        "banner_dz4hFG": {
+          "settings": {
+            "button_link": "shopify://products/maglia-retro-home-as-roma-1998-99"
+          }
+        },
+        "product_Hi8nzg": {
+          "settings": {
+            "image": "shopify://shop_images/1500x1500-slider-maglia-barilla-tappeto.webp",
+            "title": "1993"
+          }
+        }
+      }
     }
   },
   "order": [
     "slideshow",
     "featured_collections_98MYaV",
+    "image_with_text_overlay_wQG487",
     "featured_giftcard_AtRUhJ",
     "image_with_text_overlay_xT6TV",
     "featured_collections_cYJfTj",
@@ -242,7 +259,6 @@
     "featured_collections_MFpNjj",
     "featured_collections_ecqrJR",
     "collection_list_NVDbTz",
-    "image_with_text_overlay_wQG487",
     "image_with_text_overlay_Vp3dBY",
     "collection_list_LEqCw4"
   ]
