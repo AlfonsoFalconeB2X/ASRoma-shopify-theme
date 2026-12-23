@@ -989,36 +989,18 @@
             "overlay_position": "top"
           }
         },
-        "product_Hi8nzg": {
+        "product_my4fR3": {
           "type": "product",
           "settings": {
-            "product": "",
-            "image": "shopify://shop_images/1500x1500-slider-copa-maglie-retro-2000-2001-champions-palio.jpg",
-            "expand_product": false,
-            "content_position": "place-self-end-start text-start",
-            "subheading": "",
-            "title": "2001/2002",
-            "button_position": "end",
-            "button_text": "",
-            "button_link": "shopify://products/maglia-retro-as-roma-2001-2002",
-            "button_style": "solid",
-            "button_variant": "primary",
-            "add_icon_to_button": true,
-            "overlay_position": "top"
-          }
-        },
-        "product_BcrhJw": {
-          "type": "product",
-          "settings": {
-            "product": "",
-            "image": "shopify://shop_images/1500x1500-slider-copa-maglie-retro-1999-2000-rossa.jpg",
+            "product": "sciarpa-elvis-lives-x-as-roma",
+            "image": "shopify://shop_images/1500x1500-slider-copa-maglie-retro-1999-2000-nera.jpg",
             "expand_product": false,
             "content_position": "place-self-end-start text-start",
             "subheading": "",
             "title": "1999/2000",
             "button_position": "end",
             "button_text": "",
-            "button_link": "shopify://products/maglia-retro-as-roma-home-1999-2000",
+            "button_link": "shopify://products/maglia-retro-as-roma-third-1999-2000",
             "button_style": "solid",
             "button_variant": "primary",
             "add_icon_to_button": true,
@@ -1043,18 +1025,18 @@
             "overlay_position": "top"
           }
         },
-        "product_my4fR3": {
+        "product_Hi8nzg": {
           "type": "product",
           "settings": {
-            "product": "sciarpa-elvis-lives-x-as-roma",
-            "image": "shopify://shop_images/1500x1500-slider-copa-maglie-retro-1999-2000-nera.jpg",
+            "product": "",
+            "image": "shopify://shop_images/1500x1500-slider-copa-maglie-retro-2000-2001-champions-palio.jpg",
             "expand_product": false,
             "content_position": "place-self-end-start text-start",
             "subheading": "",
-            "title": "1999/2000",
+            "title": "2001/2002",
             "button_position": "end",
             "button_text": "",
-            "button_link": "shopify://products/maglia-retro-as-roma-third-1999-2000",
+            "button_link": "shopify://products/maglia-retro-as-roma-2001-2002",
             "button_style": "solid",
             "button_variant": "primary",
             "add_icon_to_button": true,
@@ -1064,10 +1046,9 @@
       },
       "block_order": [
         "banner_dz4hFG",
-        "product_Hi8nzg",
-        "product_BcrhJw",
+        "product_my4fR3",
         "product_GBcNwW",
-        "product_my4fR3"
+        "product_Hi8nzg"
       ],
       "name": "Collection - Maglie Retro",
       "settings": {
