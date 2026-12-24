@@ -115,7 +115,8 @@
       "blocks": {
         "banner_dz4hFG": {
           "settings": {
-            "button_link": "shopify://products/maglia-retro-home-as-roma-1998-99"
+            "image": "shopify://shop_images/1500x1500-slider-copa-maglie-retro-1998-1999-maglia-bianca.jpg",
+            "button_link": "shopify://products/maglia-retro-away-as-roma-1998-99"
           }
         },
         "product_Hi8nzg": {
