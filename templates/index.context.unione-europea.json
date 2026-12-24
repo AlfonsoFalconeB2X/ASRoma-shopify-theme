@@ -85,9 +85,26 @@
       }
     },
     "image_with_text_overlay_BYy9Q7": {
-      "disabled": false,
+      "disabled": true,
       "settings": {},
       "blocks": {}
+    },
+    "collection_list_YAtmYw": {
+      "settings": {},
+      "blocks": {
+        "banner_dz4hFG": {
+          "settings": {
+            "button_link": "",
+            "image": "shopify://shop_images/1500x1500-slider-copa-maglie-retro-1998-1999-maglia-bianca_51d9d36f-270e-41d2-9aa0-88c2cc1b98e7.jpg"
+          }
+        },
+        "product_Hi8nzg": {
+          "settings": {
+            "image": "shopify://shop_images/1500x1500-slider-maglia-barilla-tappeto.webp",
+            "title": "1993"
+          }
+        }
+      }
     },
     "image_with_text_overlay_789TTQ": {
       "disabled": false,
@@ -217,22 +234,6 @@
         "collection_bHVJHc",
         "collection_JDzgdX"
       ]
-    },
-    "collection_list_YAtmYw": {
-      "settings": {},
-      "blocks": {
-        "banner_dz4hFG": {
-          "settings": {
-            "button_link": "shopify://products/maglia-retro-home-as-roma-1998-99"
-          }
-        },
-        "product_Hi8nzg": {
-          "settings": {
-            "image": "shopify://shop_images/1500x1500-slider-maglia-barilla-tappeto.webp",
-            "title": "1993"
-          }
-        }
-      }
     }
   },
   "order": [
