@@ -56,6 +56,11 @@
       "settings": {},
       "blocks": {}
     },
+    "image_with_text_overlay_wQG487": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {}
+    },
     "image_with_text_overlay_xT6TV": {
       "disabled": false,
       "settings": {
@@ -96,7 +101,30 @@
       "settings": {
         "content_width": "xs"
       },
-      "blocks": {}
+      "blocks": {
+        "button_pYNKTt": {
+          "settings": {
+            "url": "https://store.asroma.com/collections/maglie-retro-as-roma"
+          }
+        }
+      }
+    },
+    "collection_list_YAtmYw": {
+      "settings": {},
+      "blocks": {
+        "banner_dz4hFG": {
+          "settings": {
+            "button_link": "shopify://products/maglia-retro-home-as-roma-1998-99"
+          }
+        },
+        "product_Hi8nzg": {
+          "settings": {
+            "image": "shopify://shop_images/1500x1500-slider-maglia-barilla-tappeto.webp",
+            "title": "1993",
+            "button_link": "shopify://products/as-roma-maglia-home-93-adidas-originals-uomo"
+          }
+        }
+      }
     },
     "image_with_text_overlay_789TTQ": {
       "disabled": false,
@@ -183,11 +211,6 @@
       "settings": {},
       "blocks": {}
     },
-    "image_with_text_overlay_wQG487": {
-      "disabled": false,
-      "settings": {},
-      "blocks": {}
-    },
     "image_with_text_overlay_Vp3dBY": {
       "disabled": true,
       "settings": {},
@@ -245,23 +268,6 @@
         "product_TaxE3p",
         "product_YgqD4k"
       ]
-    },
-    "collection_list_YAtmYw": {
-      "settings": {},
-      "blocks": {
-        "banner_dz4hFG": {
-          "settings": {
-            "button_link": "shopify://products/maglia-retro-home-as-roma-1998-99"
-          }
-        },
-        "product_Hi8nzg": {
-          "settings": {
-            "image": "shopify://shop_images/1500x1500-slider-maglia-barilla-tappeto.webp",
-            "title": "1993",
-            "button_link": "shopify://products/as-roma-maglia-home-93-adidas-originals-uomo"
-          }
-        }
-      }
     }
   },
   "order": [
