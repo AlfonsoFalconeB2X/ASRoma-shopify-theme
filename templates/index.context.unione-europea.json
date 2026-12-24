@@ -94,14 +94,15 @@
       "blocks": {
         "banner_dz4hFG": {
           "settings": {
-            "button_link": "",
-            "image": "shopify://shop_images/1500x1500-slider-copa-maglie-retro-1998-1999-maglia-bianca_51d9d36f-270e-41d2-9aa0-88c2cc1b98e7.jpg"
+            "image": "shopify://shop_images/1500x1500-slider-copa-maglie-retro-1998-1999-maglia-bianca_51d9d36f-270e-41d2-9aa0-88c2cc1b98e7.jpg",
+            "button_link": ""
           }
         },
         "product_Hi8nzg": {
           "settings": {
-            "image": "shopify://shop_images/1500x1500-slider-maglia-barilla-tappeto.webp",
-            "title": "1993"
+            "image": "shopify://shop_images/1500x1500-slider-copa-maglia-as-roma-1998-1999.jpg",
+            "title": "1998/1999",
+            "button_link": ""
           }
         }
       }
