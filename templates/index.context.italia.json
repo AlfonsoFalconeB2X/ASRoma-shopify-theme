@@ -16,6 +16,11 @@
     "slideshow": {
       "settings": {},
       "blocks": {
+        "image_XErMPn": {
+          "settings": {
+            "mobile_image": "shopify://shop_images/1200x1600-slider-dsquared2-x-as-roma-new.webp"
+          }
+        },
         "image_UqYwdb": {
           "disabled": false,
           "settings": {}
@@ -39,11 +44,6 @@
           "disabled": true,
           "settings": {
             "gradient_overlay": "linear-gradient(180deg, rgba(NaN, NaN, NaN, 0), rgba(4, 4, 4, 0.65) 100%)"
-          }
-        },
-        "image_XErMPn": {
-          "settings": {
-            "mobile_image": "shopify://shop_images/1200x1600-slider-dsquared2-x-as-roma-new.webp"
           }
         }
       },
@@ -279,6 +279,7 @@
   },
   "order": [
     "slideshow",
+    "featured_collections_ecqrJR",
     "featured_collections_PVHEUF",
     "featured_collections_98MYaV",
     "image_with_text_overlay_wQG487",
@@ -298,7 +299,6 @@
     "featured_collections_jdaTBY",
     "image_with_text_overlay_Rd3Jwz",
     "featured_collections_MFpNjj",
-    "featured_collections_ecqrJR",
     "react_product_selector_rjQCQY",
     "image_with_text_overlay_Vp3dBY",
     "collection_list_LEqCw4",
