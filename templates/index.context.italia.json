@@ -40,6 +40,11 @@
           "settings": {
             "gradient_overlay": "linear-gradient(180deg, rgba(NaN, NaN, NaN, 0), rgba(4, 4, 4, 0.65) 100%)"
           }
+        },
+        "image_XErMPn": {
+          "settings": {
+            "mobile_image": "shopify://shop_images/1200x1600-slider-dsquared2-x-as-roma-new.webp"
+          }
         }
       },
       "block_order": [
