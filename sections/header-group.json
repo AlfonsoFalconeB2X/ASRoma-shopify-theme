@@ -14,6 +14,13 @@
     "announcement_bar_McT9Bq": {
       "type": "announcement-bar",
       "blocks": {
+        "message_F8NQaN": {
+          "type": "message",
+          "disabled": true,
+          "settings": {
+            "text": "<a href=\"/collections/dsquared2-x-as-roma\" title=\"Dsquared2 x AS Roma\">Dsquared2 x AS Roma🔥</a>"
+          }
+        },
         "message_C3RTzf": {
           "type": "message",
           "settings": {
@@ -27,13 +34,6 @@
             "text": "<a href=\"/collections/fleece-as-roma\" title=\"Fleece AS Roma\">Scopri la nuova ASR Core Shield</a>"
           }
         },
-        "message_F8NQaN": {
-          "type": "message",
-          "disabled": true,
-          "settings": {
-            "text": "<a href=\"/collections/dsquared2-x-as-roma\" title=\"Dsquared2 x AS Roma\">Dsquared2 x AS Roma🔥</a>"
-          }
-        },
         "message_PqTtHr": {
           "type": "message",
           "disabled": true,
@@ -43,9 +43,9 @@
         }
       },
       "block_order": [
+        "message_F8NQaN",
         "message_C3RTzf",
         "message_wMX44m",
-        "message_F8NQaN",
         "message_PqTtHr"
       ],
       "name": "Announcement Bar",
