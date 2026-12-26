@@ -156,6 +156,7 @@
       "blocks": {}
     },
     "image_with_text_overlay_zCiiak": {
+      "disabled": true,
       "settings": {},
       "blocks": {
         "button_TNXfKK": {
@@ -216,7 +217,7 @@
       "blocks": {}
     },
     "react_product_selector_rjQCQY": {
-      "disabled": false,
+      "disabled": true,
       "settings": {},
       "blocks": {}
     },
@@ -257,12 +258,12 @@
       "block_order": [
         "collection_BjakaA",
         "collection_QfNrUV",
-        "collection_mBTU8A",
         "collection_TNTgYJ",
         "collection_bHVJHc",
         "collection_KX4H8q",
         "collection_6y7Fti",
         "collection_C6WYpH",
+        "collection_mBTU8A",
         "collection_JDzgdX"
       ]
     },
@@ -277,16 +278,21 @@
         "product_TaxE3p",
         "product_YgqD4k"
       ]
+    },
+    "featured_collections_zw9Azr": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
     }
   },
   "order": [
     "slideshow",
     "featured_collections_ecqrJR",
     "featured_collections_PVHEUF",
-    "image_with_text_overlay_QLXfgU",
-    "featured_collections_98MYaV",
     "image_with_text_overlay_wQG487",
     "featured_giftcard_AtRUhJ",
+    "image_with_text_overlay_QLXfgU",
+    "featured_collections_98MYaV",
     "image_with_text_overlay_xT6TV",
     "featured_collections_cYJfTj",
     "image_with_text_overlay_BYy9Q7",
