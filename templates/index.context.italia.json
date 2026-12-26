@@ -23,7 +23,9 @@
         },
         "image_UqYwdb": {
           "disabled": false,
-          "settings": {}
+          "settings": {
+            "end_date": "2026-12-28 08:56"
+          }
         },
         "image_J3t83i": {
           "disabled": true,
@@ -281,6 +283,7 @@
     "slideshow",
     "featured_collections_ecqrJR",
     "featured_collections_PVHEUF",
+    "image_with_text_overlay_QLXfgU",
     "featured_collections_98MYaV",
     "image_with_text_overlay_wQG487",
     "featured_giftcard_AtRUhJ",
@@ -290,7 +293,6 @@
     "collection_list_YAtmYw",
     "image_with_text_overlay_789TTQ",
     "featured_collections_c4HQey",
-    "image_with_text_overlay_QLXfgU",
     "image_with_text_overlay_zCiiak",
     "featured_collections_zw9Azr",
     "image_with_text_overlay_DPXRU8",
