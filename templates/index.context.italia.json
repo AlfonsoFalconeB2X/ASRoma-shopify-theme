@@ -168,10 +168,7 @@
     },
     "image_with_text_overlay_DPXRU8": {
       "disabled": false,
-      "settings": {
-        "image": "shopify://shop_images/2500x900_0973e712-1fe7-4828-9bdf-7efec88be27f.jpg",
-        "mobile_image": "shopify://shop_images/1200x1600_3b1234ef-661a-471f-ae21-bd68d3e352c3.jpg"
-      },
+      "settings": {},
       "blocks": {}
     },
     "image_with_text_overlay_e7VyVW": {
@@ -229,10 +226,6 @@
     "collection_list_LEqCw4": {
       "settings": {},
       "blocks": {
-        "collection_mBTU8A": {
-          "disabled": false,
-          "settings": {}
-        },
         "collection_TNTgYJ": {
           "disabled": false,
           "settings": {
@@ -252,6 +245,10 @@
         },
         "collection_6y7Fti": {
           "disabled": true,
+          "settings": {}
+        },
+        "collection_mBTU8A": {
+          "disabled": false,
           "settings": {}
         }
       },
