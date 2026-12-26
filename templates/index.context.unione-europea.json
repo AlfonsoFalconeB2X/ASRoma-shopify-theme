@@ -13,46 +13,6 @@
   },
   "parent": "index.json",
   "sections": {
-    "slideshow": {
-      "disabled": false,
-      "settings": {},
-      "blocks": {
-        "image_UqYwdb": {
-          "disabled": false,
-          "settings": {}
-        },
-        "image_J3t83i": {
-          "disabled": true,
-          "settings": {
-            "end_date": ""
-          }
-        },
-        "image_jFwRbg": {
-          "disabled": true,
-          "settings": {}
-        },
-        "image_F63Mzh": {
-          "disabled": true,
-          "settings": {
-            "end_date": "",
-            "image": "shopify://shop_images/3200x1200-slider-as-roma-home-kit-26-27.webp"
-          }
-        },
-        "image_r7gbFB": {
-          "disabled": true,
-          "settings": {
-            "gradient_overlay": "linear-gradient(180deg, rgba(NaN, NaN, NaN, 0), rgba(4, 4, 4, 0.65) 100%)"
-          }
-        }
-      },
-      "block_order": [
-        "image_UqYwdb",
-        "image_J3t83i",
-        "image_jFwRbg",
-        "image_F63Mzh",
-        "image_r7gbFB"
-      ]
-    },
     "image_with_text_overlay_xT6TV": {
       "disabled": false,
       "settings": {
@@ -234,6 +194,47 @@
         "collection_C6WYpH",
         "collection_bHVJHc",
         "collection_JDzgdX"
+      ]
+    },
+    "slideshow": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {
+        "image_UqYwdb": {
+          "disabled": false,
+          "settings": {}
+        },
+        "image_J3t83i": {
+          "disabled": true,
+          "settings": {
+            "end_date": ""
+          }
+        },
+        "image_jFwRbg": {
+          "disabled": true,
+          "settings": {}
+        },
+        "image_F63Mzh": {
+          "disabled": true,
+          "settings": {
+            "end_date": "",
+            "image": "shopify://shop_images/3200x1200-slider-as-roma-home-kit-26-27.webp"
+          }
+        },
+        "image_r7gbFB": {
+          "disabled": true,
+          "settings": {
+            "gradient_overlay": "linear-gradient(180deg, rgba(NaN, NaN, NaN, 0), rgba(4, 4, 4, 0.65) 100%)"
+          }
+        }
+      },
+      "block_order": [
+        "image_XErMPn",
+        "image_UqYwdb",
+        "image_J3t83i",
+        "image_jFwRbg",
+        "image_F63Mzh",
+        "image_r7gbFB"
       ]
     }
   },
