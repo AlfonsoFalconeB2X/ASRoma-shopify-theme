@@ -19,7 +19,7 @@
       },
       "blocks": {
         "message_F8NQaN": {
-          "disabled": false,
+          "disabled": true,
           "settings": {}
         },
         "message_PqTtHr": {
