@@ -642,11 +642,11 @@
         "collection_BeV6th": {
           "type": "collection",
           "settings": {
-            "collection": "uefa-champions-league-selection",
+            "collection": "peanuts-x-as-roma",
             "products_count": 15,
             "title": "",
-            "link_url": "shopify://collections/uefa-champions-league-selection",
-            "link_text": "Scopri la Champions League Collection",
+            "link_url": "shopify://collections/peanuts-x-as-roma",
+            "link_text": "Scopri Peanuts x AS Roma",
             "link_type": "primary",
             "link_position": "bottom",
             "show_icon": true
