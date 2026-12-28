@@ -18,12 +18,12 @@
         "cycle_speed": 6
       },
       "blocks": {
-        "message_PqTtHr": {
-          "disabled": true,
-          "settings": {}
-        },
         "message_F8NQaN": {
           "disabled": false,
+          "settings": {}
+        },
+        "message_PqTtHr": {
+          "disabled": true,
           "settings": {}
         }
       },
@@ -65,6 +65,7 @@
       },
       "block_order": [
         "mega_menu_VgkKrT",
+        "mega_menu_H9gRek",
         "mega_menu_TXeTWr",
         "mega_menu_nf8ycj",
         "mega_menu_dYamtm",
