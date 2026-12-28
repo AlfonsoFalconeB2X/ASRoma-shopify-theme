@@ -255,11 +255,11 @@
         "collection_4hdhPY": {
           "type": "collection",
           "settings": {
-            "collection": "kit-gara-home",
+            "collection": "carousel-centenario-as-roma",
             "products_count": 15,
             "title": "",
-            "link_url": "shopify://collections/kit-gara-home",
-            "link_text": "Scopri Home Kit 26/27",
+            "link_url": "shopify://collections/carousel-centenario-as-roma",
+            "link_text": "Scopri Adidas anniversary collection",
             "link_type": "primary",
             "link_position": "bottom",
             "show_icon": true
@@ -269,6 +269,7 @@
       "block_order": [
         "collection_4hdhPY"
       ],
+      "disabled": true,
       "name": "Carousel Centenario",
       "settings": {
         "separate_section_with_border": false,
