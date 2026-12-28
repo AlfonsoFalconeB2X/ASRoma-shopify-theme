@@ -14,7 +14,7 @@
       "settings": {
         "color_scheme": "",
         "image": "{{ collection.metafields.custom.collection_banner.value }}",
-        "image_size": "sm",
+        "image_size": "auto",
         "allow_transparent_header": true,
         "show_image": true,
         "reveal": true,
