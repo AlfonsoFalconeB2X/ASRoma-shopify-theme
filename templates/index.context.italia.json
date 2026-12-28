@@ -74,6 +74,14 @@
       "settings": {},
       "blocks": {}
     },
+    "featured_collections_zw9Azr": {
+      "settings": {
+        "stack_products": false,
+        "products_per_row_mobile": "2",
+        "products_per_row_desktop": 3
+      },
+      "blocks": {}
+    },
     "image_with_text_overlay_QLXfgU": {
       "disabled": false,
       "settings": {},
@@ -276,14 +284,6 @@
         "product_TaxE3p",
         "product_YgqD4k"
       ]
-    },
-    "featured_collections_zw9Azr": {
-      "settings": {
-        "stack_products": true,
-        "products_per_row_mobile": "2",
-        "products_per_row_desktop": 3
-      },
-      "blocks": {}
     }
   },
   "order": [
