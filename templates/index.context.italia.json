@@ -169,17 +169,6 @@
       },
       "blocks": {}
     },
-    "image_with_text_overlay_zCiiak": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {
-        "button_TNXfKK": {
-          "settings": {
-            "text": ""
-          }
-        }
-      }
-    },
     "image_with_text_overlay_DPXRU8": {
       "disabled": false,
       "settings": {},
@@ -301,7 +290,6 @@
     "collection_list_YAtmYw",
     "image_with_text_overlay_789TTQ",
     "featured_collections_c4HQey",
-    "image_with_text_overlay_zCiiak",
     "image_with_text_overlay_DPXRU8",
     "image_with_text_overlay_e7VyVW",
     "image_with_text_overlay_j8nrRg",
