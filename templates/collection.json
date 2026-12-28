@@ -23,7 +23,7 @@
         "show_collection_description": true,
         "content_width": "xs",
         "overlay_color": "#000000",
-        "overlay_opacity": 30
+        "overlay_opacity": 5
       }
     },
     "main": {
