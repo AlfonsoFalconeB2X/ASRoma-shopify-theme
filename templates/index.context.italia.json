@@ -276,6 +276,13 @@
         "product_TaxE3p",
         "product_YgqD4k"
       ]
+    },
+    "featured_collections_zw9Azr": {
+      "settings": {
+        "stack_products": true,
+        "products_per_row_mobile": "2"
+      },
+      "blocks": {}
     }
   },
   "order": [
