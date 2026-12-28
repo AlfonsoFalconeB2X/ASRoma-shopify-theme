@@ -19,15 +19,8 @@
         "cycle_speed": 5
       },
       "blocks": {
-        "message_kKMXY": {
-          "type": "message",
-          "disabled": false,
-          "settings": {
-            "text": "Announce something here"
-          }
-        },
         "message_F8NQaN": {
-          "disabled": true,
+          "disabled": false,
           "settings": {}
         },
         "message_PqTtHr": {
@@ -36,10 +29,9 @@
         }
       },
       "block_order": [
-        "message_kKMXY",
+        "message_F8NQaN",
         "message_C3RTzf",
         "message_wMX44m",
-        "message_F8NQaN",
         "message_PqTtHr"
       ]
     },
