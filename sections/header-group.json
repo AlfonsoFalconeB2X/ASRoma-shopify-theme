@@ -84,6 +84,24 @@
             "image_2_link": ""
           }
         },
+        "mega_menu_H9gRek": {
+          "type": "mega_menu",
+          "name": "Centenario",
+          "settings": {
+            "menu_item": "Kit gara anniversary",
+            "content_position": "start",
+            "collections_header_image_height": 160,
+            "show_collections_header_image_on_mobile": false,
+            "images_position": "right",
+            "image_1": "shopify://shop_images/300x300-slider-as-roma-home-kit-26-27..jpg",
+            "image_1_heading": "",
+            "image_1_text": "VEDI TUTTO",
+            "image_1_link": "shopify://collections/as-roma-anniversary-kit-gara",
+            "image_2_heading": "",
+            "image_2_text": "",
+            "image_2_link": ""
+          }
+        },
         "mega_menu_TXeTWr": {
           "type": "mega_menu",
           "settings": {
@@ -236,6 +254,7 @@
       },
       "block_order": [
         "mega_menu_VgkKrT",
+        "mega_menu_H9gRek",
         "mega_menu_TXeTWr",
         "mega_menu_nf8ycj",
         "mega_menu_dYamtm",
