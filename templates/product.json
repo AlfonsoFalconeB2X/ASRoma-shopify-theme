@@ -42,9 +42,9 @@
         },
         "liquid_8CJQDH": {
           "type": "liquid",
-          "name": "Ritardo spedizioni",
+          "name": "Dsquared2 Pre Sale Felpa",
           "settings": {
-            "liquid": "{% if product.tags contains 'ship-delay' %}\n<div style=\"background-color: #ffedc2; border: 1px solid #dba42f; color: #8e001c; padding: 12px 16px; border-radius: 4px; margin: 15px 0; font-size: 14px; line-height: 1.4; text-align: center;\">{% if request.locale.iso_code == 'it' %}La consegna degli ordini contenenti prodotti personalizzati potrebbe subire alcuni ritardi nella spedizione. Ci scusiamo per il disagio.{% elsif request.locale.iso_code == 'en' %}Delivery of orders containing personalised products may be subject to some shipping delays. We apologise for any inconvenience.{% endif %}</div>\n{% endif %}"
+            "liquid": "<p>{% if product.tags contains 'dsquared2-pre-sale' %}</p>\n<div style=\"background-color: #ffedc2; border: 1px solid #dba42f; color: #8e001c; padding: 12px 16px; border-radius: 4px; margin: 15px 0; font-size: 14px; line-height: 1.4; text-align: center;\">{% if request.locale.iso_code == 'it' %}<strong>PRE-SALE: gli ordini che contengono questo prodotto, saranno consegnati a partire da fine gennaio.</strong>{% elsif request.locale.iso_code == 'en' %}<strong>PRE-SALE: Orders containing this product will be delivered from the end of January.</strong>{% endif %}</div>\n<p>{% endif %}</p>"
           }
         },
         "separator": {
