@@ -17,8 +17,13 @@
       "disabled": false,
       "settings": {},
       "blocks": {
+        "image_XErMPn": {
+          "settings": {
+            "start_date": "2026-12-28 08:44"
+          }
+        },
         "image_UqYwdb": {
-          "disabled": false,
+          "disabled": true,
           "settings": {}
         },
         "image_J3t83i": {
@@ -43,11 +48,6 @@
           "settings": {
             "gradient_overlay": "linear-gradient(180deg, rgba(NaN, NaN, NaN, 0), rgba(4, 4, 4, 0.65) 100%)"
           }
-        },
-        "image_XErMPn": {
-          "settings": {
-            "start_date": "2026-12-28 08:44"
-          }
         }
       },
       "block_order": [
@@ -65,7 +65,7 @@
       "blocks": {}
     },
     "image_with_text_overlay_QLXfgU": {
-      "disabled": true,
+      "disabled": false,
       "settings": {},
       "blocks": {}
     },
