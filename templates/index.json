@@ -643,7 +643,7 @@
           "type": "collection",
           "settings": {
             "collection": "peanuts-x-as-roma",
-            "products_count": 15,
+            "products_count": 4,
             "title": "",
             "link_url": "shopify://collections/peanuts-x-as-roma",
             "link_text": "Scopri Peanuts x AS Roma",
@@ -664,7 +664,7 @@
         "products_per_row_mobile": "2",
         "products_per_row_desktop": 4,
         "content_position": "start",
-        "main_title": "Peanuts x AS Roma Collection"
+        "main_title": "Peanuts x AS Roma"
       }
     },
     "featured_collections_98MYaV": {
