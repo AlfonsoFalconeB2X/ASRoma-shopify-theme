@@ -13,6 +13,62 @@
   },
   "parent": "index.json",
   "sections": {
+    "slideshow": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {
+        "image_UqYwdb": {
+          "disabled": false,
+          "settings": {}
+        },
+        "image_J3t83i": {
+          "disabled": true,
+          "settings": {
+            "end_date": ""
+          }
+        },
+        "image_jFwRbg": {
+          "disabled": true,
+          "settings": {}
+        },
+        "image_F63Mzh": {
+          "disabled": true,
+          "settings": {
+            "end_date": "",
+            "image": "shopify://shop_images/3200x1200-slider-as-roma-home-kit-26-27.webp"
+          }
+        },
+        "image_r7gbFB": {
+          "disabled": true,
+          "settings": {
+            "gradient_overlay": "linear-gradient(180deg, rgba(NaN, NaN, NaN, 0), rgba(4, 4, 4, 0.65) 100%)"
+          }
+        },
+        "image_XErMPn": {
+          "settings": {
+            "start_date": "2026-12-28 08:44"
+          }
+        }
+      },
+      "block_order": [
+        "image_XErMPn",
+        "image_UqYwdb",
+        "image_J3t83i",
+        "image_jFwRbg",
+        "image_F63Mzh",
+        "image_r7gbFB"
+      ]
+    },
+    "featured_collections_ecqrJR": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "image_with_text_overlay_QLXfgU": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
     "image_with_text_overlay_xT6TV": {
       "disabled": false,
       "settings": {
@@ -77,11 +133,6 @@
       "settings": {},
       "blocks": {}
     },
-    "image_with_text_overlay_QLXfgU": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
-    },
     "image_with_text_overlay_e7VyVW": {
       "disabled": true,
       "settings": {},
@@ -109,6 +160,16 @@
       },
       "blocks": {}
     },
+    "image_with_text_overlay_zCiiak": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "featured_collections_zw9Azr": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
     "image_with_text_overlay_DPXRU8": {
       "disabled": false,
       "settings": {
@@ -123,11 +184,6 @@
       "blocks": {}
     },
     "featured_collections_MFpNjj": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
-    },
-    "featured_collections_ecqrJR": {
       "disabled": true,
       "settings": {},
       "blocks": {}
@@ -166,16 +222,16 @@
           "disabled": true,
           "settings": {}
         },
-        "collection_mBTU8A": {
-          "disabled": false,
-          "settings": {}
-        },
         "collection_KX4H8q": {
           "settings": {
             "image": "shopify://shop_images/1500x1500-elvis-lives-felpa-1.webp",
             "title": "Felpe",
             "button_link": "shopify://collections/abbigliamento-uomo"
           }
+        },
+        "collection_mBTU8A": {
+          "disabled": false,
+          "settings": {}
         },
         "collection_bHVJHc": {
           "disabled": true,
@@ -192,57 +248,6 @@
         "collection_bHVJHc",
         "collection_JDzgdX"
       ]
-    },
-    "slideshow": {
-      "disabled": false,
-      "settings": {},
-      "blocks": {
-        "image_UqYwdb": {
-          "disabled": false,
-          "settings": {}
-        },
-        "image_J3t83i": {
-          "disabled": true,
-          "settings": {
-            "end_date": ""
-          }
-        },
-        "image_jFwRbg": {
-          "disabled": true,
-          "settings": {}
-        },
-        "image_F63Mzh": {
-          "disabled": true,
-          "settings": {
-            "end_date": "",
-            "image": "shopify://shop_images/3200x1200-slider-as-roma-home-kit-26-27.webp"
-          }
-        },
-        "image_r7gbFB": {
-          "disabled": true,
-          "settings": {
-            "gradient_overlay": "linear-gradient(180deg, rgba(NaN, NaN, NaN, 0), rgba(4, 4, 4, 0.65) 100%)"
-          }
-        }
-      },
-      "block_order": [
-        "image_XErMPn",
-        "image_UqYwdb",
-        "image_J3t83i",
-        "image_jFwRbg",
-        "image_F63Mzh",
-        "image_r7gbFB"
-      ]
-    },
-    "featured_collections_zw9Azr": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
-    },
-    "image_with_text_overlay_zCiiak": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
     }
   },
   "order": [
