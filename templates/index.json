@@ -276,8 +276,8 @@
       "name": "Banner Peanuts",
       "settings": {
         "image_size": "auto",
-        "image": "shopify://shop_images/2500x900_slider_peanuts.webp",
-        "mobile_image": "shopify://shop_images/1200x1600-slider-peanuts-x-as-roma-3.jpg",
+        "image": "shopify://shop_images/2500x900-slider-peanuts-x-as-roma-1.jpg",
+        "mobile_image": "shopify://shop_images/1200x1600-slider-peanuts-x-as-roma-1.jpg",
         "enable_image_link": true,
         "image_link": "shopify://collections/peanuts-x-as-roma",
         "allow_transparent_header": false,
