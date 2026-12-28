@@ -14,11 +14,11 @@
       "settings": {
         "color_scheme": "",
         "image": "{{ collection.metafields.custom.collection_banner.value }}",
-        "image_size": "md",
+        "image_size": "auto",
         "allow_transparent_header": false,
         "show_image": true,
         "reveal": false,
-        "enable_parallax": true,
+        "enable_parallax": false,
         "show_collection_title": false,
         "show_collection_description": true,
         "content_width": "xs",
