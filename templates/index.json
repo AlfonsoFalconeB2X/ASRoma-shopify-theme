@@ -554,47 +554,6 @@
         "main_title": "Maglie Retro"
       }
     },
-    "image_with_text_overlay_zCiiak": {
-      "type": "image-with-text-overlay",
-      "blocks": {
-        "heading_da6NXx": {
-          "type": "heading",
-          "settings": {
-            "text": ""
-          }
-        },
-        "button_TNXfKK": {
-          "type": "button",
-          "settings": {
-            "style": "outline",
-            "text": "Scopri la collezione Champions League",
-            "url": "shopify://collections/uefa-champions-league-selection",
-            "button_style": "link",
-            "button_variant": "secondary"
-          }
-        }
-      },
-      "block_order": [
-        "heading_da6NXx",
-        "button_TNXfKK"
-      ],
-      "name": "BANNER CHAMPIONS LEAGUE",
-      "settings": {
-        "image_size": "auto",
-        "image": "shopify://shop_images/2500X900-slider-collezione-uefa-champions-league-as-roma.jpg",
-        "mobile_image": "shopify://shop_images/1200X1600-slider-collezione-uefa-champions-league-as-roma_jpg.jpg",
-        "enable_image_link": true,
-        "image_link": "shopify://collections/uefa-champions-league-selection",
-        "allow_transparent_header": false,
-        "reveal_on_scroll": true,
-        "remove_vertical_spacing": false,
-        "content_width": "xs",
-        "mobile_text_position": "place-self-end-center text-center",
-        "desktop_text_position": "sm:place-self-end-center sm:text-center",
-        "overlay_bg": true,
-        "style_olverlay": "gradient"
-      }
-    },
     "image_with_text_overlay_QLXfgU": {
       "type": "image-with-text-overlay",
       "blocks": {
@@ -1361,7 +1320,6 @@
     "featured_collections_jdaTBY",
     "image_with_text_overlay_BYy9Q7",
     "featured_collections_MFpNjj",
-    "image_with_text_overlay_zCiiak",
     "image_with_text_overlay_QLXfgU",
     "featured_collections_zw9Azr",
     "featured_collections_98MYaV",
