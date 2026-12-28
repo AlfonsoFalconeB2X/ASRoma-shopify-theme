@@ -249,6 +249,37 @@
         "main_title": "Home Kit 26/27"
       }
     },
+    "featured_collections_9PyFa4": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_4hdhPY": {
+          "type": "collection",
+          "settings": {
+            "collection": "kit-gara-home",
+            "products_count": 15,
+            "title": "",
+            "link_url": "shopify://collections/kit-gara-home",
+            "link_text": "Scopri Home Kit 26/27",
+            "link_type": "primary",
+            "link_position": "bottom",
+            "show_icon": true
+          }
+        }
+      },
+      "block_order": [
+        "collection_4hdhPY"
+      ],
+      "name": "Carousel Centenario",
+      "settings": {
+        "separate_section_with_border": false,
+        "hide_product_information": false,
+        "stack_products": false,
+        "products_per_row_mobile": "2",
+        "products_per_row_desktop": 4,
+        "content_position": "start",
+        "main_title": "&nbsp;Adidas anniversary collection&nbsp;"
+      }
+    },
     "image_with_text_overlay_wQG487": {
       "type": "image-with-text-overlay",
       "blocks": {
@@ -1311,6 +1342,7 @@
   "order": [
     "slideshow",
     "featured_collections_PVHEUF",
+    "featured_collections_9PyFa4",
     "image_with_text_overlay_wQG487",
     "image_with_text_overlay_789TTQ",
     "featured_collections_c4HQey",
