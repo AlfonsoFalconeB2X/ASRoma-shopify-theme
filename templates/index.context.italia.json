@@ -58,12 +58,22 @@
         "image_r7gbFB"
       ]
     },
+    "featured_collections_ecqrJR": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
     "featured_collections_PVHEUF": {
       "disabled": true,
       "settings": {},
       "blocks": {}
     },
     "image_with_text_overlay_wQG487": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {}
+    },
+    "image_with_text_overlay_QLXfgU": {
       "disabled": false,
       "settings": {},
       "blocks": {}
@@ -150,11 +160,6 @@
       },
       "blocks": {}
     },
-    "image_with_text_overlay_QLXfgU": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
-    },
     "image_with_text_overlay_zCiiak": {
       "disabled": true,
       "settings": {},
@@ -165,6 +170,11 @@
           }
         }
       }
+    },
+    "featured_collections_zw9Azr": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
     },
     "image_with_text_overlay_DPXRU8": {
       "disabled": false,
@@ -207,11 +217,6 @@
           }
         }
       }
-    },
-    "featured_collections_ecqrJR": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
     },
     "react_product_selector_rjQCQY": {
       "disabled": true,
@@ -275,11 +280,6 @@
         "product_TaxE3p",
         "product_YgqD4k"
       ]
-    },
-    "featured_collections_zw9Azr": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
     }
   },
   "order": [
