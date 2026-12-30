@@ -252,6 +252,12 @@
         "collection_JDzgdX": {
           "disabled": false,
           "settings": {}
+        },
+        "collection_C6WYpH": {
+          "settings": {
+            "collection": "accessori-casa-cucina",
+            "button_link": "shopify://collections/accessori-casa-cucina"
+          }
         }
       },
       "block_order": [
