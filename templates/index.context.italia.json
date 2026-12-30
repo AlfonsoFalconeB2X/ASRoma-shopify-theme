@@ -245,6 +245,13 @@
           "disabled": true,
           "settings": {}
         },
+        "collection_C6WYpH": {
+          "disabled": true,
+          "settings": {
+            "collection": "accessori-casa-cucina",
+            "button_link": "shopify://collections/accessori-casa-cucina"
+          }
+        },
         "collection_mBTU8A": {
           "disabled": false,
           "settings": {}
@@ -252,24 +259,18 @@
         "collection_JDzgdX": {
           "disabled": false,
           "settings": {}
-        },
-        "collection_C6WYpH": {
-          "settings": {
-            "collection": "accessori-casa-cucina",
-            "button_link": "shopify://collections/accessori-casa-cucina"
-          }
         }
       },
       "block_order": [
         "collection_BjakaA",
         "collection_QfNrUV",
         "collection_TNTgYJ",
+        "collection_JDzgdX",
+        "collection_mBTU8A",
         "collection_bHVJHc",
         "collection_KX4H8q",
         "collection_6y7Fti",
-        "collection_C6WYpH",
-        "collection_mBTU8A",
-        "collection_JDzgdX"
+        "collection_C6WYpH"
       ]
     },
     "collection_list_NVDbTz": {
