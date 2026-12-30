@@ -232,7 +232,7 @@
           }
         },
         "collection_bHVJHc": {
-          "disabled": false,
+          "disabled": true,
           "settings": {
             "button_link": "shopify://products/aeterna-gin-70-cl-as-roma"
           }
@@ -246,6 +246,10 @@
           "settings": {}
         },
         "collection_mBTU8A": {
+          "disabled": false,
+          "settings": {}
+        },
+        "collection_JDzgdX": {
           "disabled": false,
           "settings": {}
         }
