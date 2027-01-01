@@ -16,6 +16,12 @@
     "slideshow": {
       "settings": {},
       "blocks": {
+        "image_r7gbFB": {
+          "disabled": false,
+          "settings": {
+            "gradient_overlay": "linear-gradient(180deg, rgba(NaN, NaN, NaN, 0), rgba(4, 4, 4, 0.65) 100%)"
+          }
+        },
         "image_XErMPn": {
           "settings": {
             "start_date": "2026-12-28 08:50",
@@ -41,12 +47,6 @@
           "settings": {
             "end_date": "",
             "image": "shopify://shop_images/3200x1200-slider-as-roma-home-kit-26-27.webp"
-          }
-        },
-        "image_r7gbFB": {
-          "disabled": false,
-          "settings": {
-            "gradient_overlay": "linear-gradient(180deg, rgba(NaN, NaN, NaN, 0), rgba(4, 4, 4, 0.65) 100%)"
           }
         }
       },
@@ -88,7 +88,7 @@
       "blocks": {}
     },
     "image_with_text_overlay_xT6TV": {
-      "disabled": false,
+      "disabled": true,
       "settings": {
         "image": "shopify://shop_images/2500x900-slider-box-aeterna-gin-il-rituale-new.webp",
         "mobile_image": "shopify://shop_images/1200x1600-slider-box-aeterna-gin-il-rituale-new.webp",
@@ -105,7 +105,7 @@
       "name": "Gin X AS Roma"
     },
     "featured_collections_cYJfTj": {
-      "disabled": false,
+      "disabled": true,
       "settings": {
         "stack_products": false,
         "products_per_row_mobile": "2",
@@ -137,6 +137,7 @@
       }
     },
     "collection_list_YAtmYw": {
+      "disabled": true,
       "settings": {},
       "blocks": {
         "banner_dz4hFG": {
@@ -155,7 +156,7 @@
       }
     },
     "image_with_text_overlay_789TTQ": {
-      "disabled": false,
+      "disabled": true,
       "settings": {
         "enable_image_link": true,
         "image_link": "shopify://collections/adidas-originals-as-roma"
@@ -163,14 +164,14 @@
       "blocks": {}
     },
     "featured_collections_c4HQey": {
-      "disabled": false,
+      "disabled": true,
       "settings": {
         "main_title": "Adidas Originals 26/27"
       },
       "blocks": {}
     },
     "image_with_text_overlay_DPXRU8": {
-      "disabled": false,
+      "disabled": true,
       "settings": {},
       "blocks": {}
     },
@@ -268,22 +269,68 @@
         "product_TaxE3p",
         "product_YgqD4k"
       ]
+    },
+    "image_with_text_overlay_mckAnq": {
+      "type": "image-with-text-overlay",
+      "disabled": true,
+      "settings": {
+        "image_size": "auto",
+        "image": "shopify://shop_images/2500x900-slider-dsquared2-x-as-roma.webp",
+        "mobile_image": "shopify://shop_images/1200x1600-slider-dsquared2-x-as-roma-new.webp",
+        "enable_image_link": true,
+        "image_link": "shopify://collections/dsquared2-x-as-roma",
+        "allow_transparent_header": false,
+        "reveal_on_scroll": true,
+        "remove_vertical_spacing": false,
+        "content_width": "xs",
+        "mobile_text_position": "place-self-end-center text-center",
+        "desktop_text_position": "sm:place-self-end-center sm:text-center",
+        "overlay_bg": true,
+        "style_olverlay": "gradient"
+      },
+      "blocks": {
+        "heading_iHEKxR": {
+          "type": "heading",
+          "disabled": false,
+          "settings": {
+            "text": ""
+          }
+        },
+        "button_hC7RB4": {
+          "type": "button",
+          "disabled": false,
+          "settings": {
+            "style": "outline",
+            "text": "Scopri di più",
+            "url": "shopify://collections/dsquared2-x-as-roma",
+            "button_style": "link",
+            "button_variant": "secondary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_iHEKxR",
+        "button_hC7RB4"
+      ],
+      "name": "BANNER DSQUARED2"
     }
   },
   "order": [
     "slideshow",
-    "featured_collections_ecqrJR",
     "featured_collections_9PyFa4",
+    "image_with_text_overlay_mckAnq",
+    "featured_collections_ecqrJR",
+    "react_product_selector_rjQCQY",
     "featured_collections_PVHEUF",
     "image_with_text_overlay_wQG487",
     "featured_collections_zw9Azr",
-    "featured_giftcard_AtRUhJ",
     "image_with_text_overlay_QLXfgU",
     "featured_collections_98MYaV",
     "image_with_text_overlay_xT6TV",
     "featured_collections_cYJfTj",
     "image_with_text_overlay_BYy9Q7",
     "collection_list_YAtmYw",
+    "featured_giftcard_AtRUhJ",
     "image_with_text_overlay_789TTQ",
     "featured_collections_c4HQey",
     "image_with_text_overlay_DPXRU8",
@@ -291,7 +338,6 @@
     "image_with_text_overlay_j8nrRg",
     "featured_collections_jdaTBY",
     "featured_collections_MFpNjj",
-    "react_product_selector_rjQCQY",
     "collection_list_LEqCw4",
     "collection_list_NVDbTz"
   ]
