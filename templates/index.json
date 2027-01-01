@@ -792,47 +792,6 @@
         "style_olverlay": "gradient"
       }
     },
-    "image_with_text_overlay_Vp3dBY": {
-      "type": "image-with-text-overlay",
-      "blocks": {
-        "heading_APjWnH": {
-          "type": "heading",
-          "settings": {
-            "text": ""
-          }
-        },
-        "button_jaKB4Q": {
-          "type": "button",
-          "settings": {
-            "style": "outline",
-            "text": "Scopri la T-shirt celebrativa AD ASTRA",
-            "url": "shopify://collections/t-shirt-celebrativa-ad-astra-as-roma",
-            "button_style": "link",
-            "button_variant": "secondary"
-          }
-        }
-      },
-      "block_order": [
-        "heading_APjWnH",
-        "button_jaKB4Q"
-      ],
-      "name": "BANNER AD ASTRA",
-      "settings": {
-        "image_size": "auto",
-        "image": "shopify://shop_images/2500x900-slider-tshirt-celebrativa-25-26-ad-astra.webp",
-        "mobile_image": "shopify://shop_images/1200x1600-slider-tshirt-celebrativa-25-26-ad-astra.webp",
-        "enable_image_link": true,
-        "image_link": "shopify://collections/t-shirt-celebrativa-ad-astra-as-roma",
-        "allow_transparent_header": false,
-        "reveal_on_scroll": true,
-        "remove_vertical_spacing": false,
-        "content_width": "xs",
-        "mobile_text_position": "place-self-end-center text-center",
-        "desktop_text_position": "sm:place-self-end-center sm:text-center",
-        "overlay_bg": true,
-        "style_olverlay": "gradient"
-      }
-    },
     "collection_list_NVDbTz": {
       "type": "collection-list",
       "blocks": {
@@ -1318,7 +1277,6 @@
     "featured_collections_cYJfTj",
     "featured_collections_ecqrJR",
     "image_with_text_overlay_xT6TV",
-    "image_with_text_overlay_Vp3dBY",
     "collection_list_NVDbTz",
     "collection_list_YAtmYw",
     "collection_list_LEqCw4",
