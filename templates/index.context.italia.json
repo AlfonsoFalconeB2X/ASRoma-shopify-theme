@@ -44,19 +44,19 @@
           }
         },
         "image_r7gbFB": {
-          "disabled": true,
+          "disabled": false,
           "settings": {
             "gradient_overlay": "linear-gradient(180deg, rgba(NaN, NaN, NaN, 0), rgba(4, 4, 4, 0.65) 100%)"
           }
         }
       },
       "block_order": [
+        "image_r7gbFB",
         "image_XErMPn",
         "image_UqYwdb",
         "image_J3t83i",
         "image_jFwRbg",
-        "image_F63Mzh",
-        "image_r7gbFB"
+        "image_F63Mzh"
       ]
     },
     "featured_collections_ecqrJR": {
