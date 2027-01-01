@@ -198,11 +198,6 @@
         "product_YgqD4k"
       ]
     },
-    "image_with_text_overlay_Vp3dBY": {
-      "disabled": true,
-      "settings": {},
-      "blocks": {}
-    },
     "collection_list_LEqCw4": {
       "settings": {},
       "blocks": {
@@ -261,7 +256,6 @@
     "react_product_selector_rjQCQY",
     "featured_collections_MFpNjj",
     "collection_list_NVDbTz",
-    "image_with_text_overlay_Vp3dBY",
     "collection_list_LEqCw4"
   ]
 }
