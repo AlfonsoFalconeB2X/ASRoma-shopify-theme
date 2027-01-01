@@ -158,13 +158,6 @@
       "settings": {},
       "blocks": {}
     },
-    "image_with_text_overlay_Rd3Jwz": {
-      "disabled": true,
-      "settings": {
-        "image_size": "auto"
-      },
-      "blocks": {}
-    },
     "image_with_text_overlay_DPXRU8": {
       "disabled": false,
       "settings": {
@@ -264,7 +257,6 @@
     "featured_collections_PVHEUF",
     "image_with_text_overlay_j8nrRg",
     "featured_collections_jdaTBY",
-    "image_with_text_overlay_Rd3Jwz",
     "image_with_text_overlay_DPXRU8",
     "react_product_selector_rjQCQY",
     "featured_collections_MFpNjj",

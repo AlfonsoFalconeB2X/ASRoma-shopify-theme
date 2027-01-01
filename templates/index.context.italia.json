@@ -189,17 +189,6 @@
       "settings": {},
       "blocks": {}
     },
-    "image_with_text_overlay_Rd3Jwz": {
-      "disabled": true,
-      "settings": {
-        "image_size": "auto",
-        "image": "shopify://shop_images/2500x900_Medaglia_ASRoma.jpg",
-        "mobile_image": "shopify://shop_images/1100x1500_Slider_Medaglia_ASRoma.jpg",
-        "enable_image_link": true,
-        "image_link": "shopify://products/medaglia-celebrativa-ufficiale-as-roma-2026-27-argento-925-32-mm"
-      },
-      "blocks": {}
-    },
     "featured_collections_MFpNjj": {
       "disabled": true,
       "settings": {},
@@ -306,7 +295,6 @@
     "image_with_text_overlay_e7VyVW",
     "image_with_text_overlay_j8nrRg",
     "featured_collections_jdaTBY",
-    "image_with_text_overlay_Rd3Jwz",
     "featured_collections_MFpNjj",
     "react_product_selector_rjQCQY",
     "image_with_text_overlay_Vp3dBY",
