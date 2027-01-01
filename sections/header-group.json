@@ -18,7 +18,7 @@
           "type": "message",
           "disabled": true,
           "settings": {
-            "text": "ASR<a href=\"/collections/as-roma-anniversary\" title=\"Centenario AS Roma\"> anniversary collection 🔥</a>"
+            "text": "<a href=\"/collections/as-roma-anniversary\" title=\"Centenario AS Roma\">ASR anniversary collection 🔥</a>"
           }
         },
         "message_F8NQaN": {
