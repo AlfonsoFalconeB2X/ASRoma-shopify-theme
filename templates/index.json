@@ -815,13 +815,13 @@
         "heading_hfGCWH",
         "button_D3UzVk"
       ],
-      "name": "BANNER INFANT COLLECTION",
+      "name": "BANNER DSQUARED2",
       "settings": {
         "image_size": "auto",
-        "image": "shopify://shop_images/2500x900-slider-infant-collection-as-roma-1.jpg",
-        "mobile_image": "shopify://shop_images/1200x1600-slider-infant-collection-as-roma-1.jpg",
+        "image": "shopify://shop_images/2500x900-slider-dsquared2-x-as-roma.webp",
+        "mobile_image": "shopify://shop_images/1200x1600-slider-dsquared2-x-as-roma-new.webp",
         "enable_image_link": true,
-        "image_link": "shopify://collections/infant-as-roma",
+        "image_link": "shopify://collections/dsquared2-x-as-roma",
         "allow_transparent_header": false,
         "reveal_on_scroll": true,
         "remove_vertical_spacing": false,
