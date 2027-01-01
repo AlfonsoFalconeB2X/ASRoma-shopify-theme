@@ -17,6 +17,12 @@
       "disabled": false,
       "settings": {},
       "blocks": {
+        "image_r7gbFB": {
+          "disabled": false,
+          "settings": {
+            "gradient_overlay": "linear-gradient(180deg, rgba(NaN, NaN, NaN, 0), rgba(4, 4, 4, 0.65) 100%)"
+          }
+        },
         "image_XErMPn": {
           "settings": {
             "start_date": "2026-12-28 08:44"
@@ -41,12 +47,6 @@
           "settings": {
             "end_date": "",
             "image": "shopify://shop_images/3200x1200-slider-as-roma-home-kit-26-27.webp"
-          }
-        },
-        "image_r7gbFB": {
-          "disabled": false,
-          "settings": {
-            "gradient_overlay": "linear-gradient(180deg, rgba(NaN, NaN, NaN, 0), rgba(4, 4, 4, 0.65) 100%)"
           }
         }
       },
@@ -75,7 +75,7 @@
       "blocks": {}
     },
     "image_with_text_overlay_xT6TV": {
-      "disabled": false,
+      "disabled": true,
       "settings": {
         "image": "shopify://shop_images/2500x900-slider-box-aeterna-gin-il-rituale-new.webp",
         "mobile_image": "shopify://shop_images/1200x1600-slider-box-aeterna-gin-il-rituale-new.webp",
@@ -92,7 +92,7 @@
       "name": "Gin X AS Roma"
     },
     "featured_collections_cYJfTj": {
-      "disabled": false,
+      "disabled": true,
       "settings": {
         "main_title": "Idee regalo"
       },
@@ -111,6 +111,7 @@
       "blocks": {}
     },
     "collection_list_YAtmYw": {
+      "disabled": true,
       "settings": {},
       "blocks": {
         "banner_dz4hFG": {
@@ -129,12 +130,12 @@
       }
     },
     "image_with_text_overlay_789TTQ": {
-      "disabled": false,
+      "disabled": true,
       "settings": {},
       "blocks": {}
     },
     "featured_collections_c4HQey": {
-      "disabled": false,
+      "disabled": true,
       "settings": {},
       "blocks": {}
     },
@@ -159,7 +160,7 @@
       "blocks": {}
     },
     "image_with_text_overlay_DPXRU8": {
-      "disabled": false,
+      "disabled": true,
       "settings": {
         "image_size": "lg",
         "enable_image_link": true
@@ -235,11 +236,11 @@
   },
   "order": [
     "slideshow",
-    "featured_collections_ecqrJR",
     "featured_collections_9PyFa4",
+    "featured_collections_ecqrJR",
+    "react_product_selector_rjQCQY",
     "image_with_text_overlay_wQG487",
     "featured_collections_zw9Azr",
-    "featured_giftcard_AtRUhJ",
     "image_with_text_overlay_QLXfgU",
     "featured_collections_98MYaV",
     "image_with_text_overlay_xT6TV",
@@ -248,12 +249,12 @@
     "collection_list_YAtmYw",
     "image_with_text_overlay_789TTQ",
     "featured_collections_c4HQey",
+    "featured_giftcard_AtRUhJ",
     "image_with_text_overlay_e7VyVW",
     "featured_collections_PVHEUF",
     "image_with_text_overlay_j8nrRg",
     "featured_collections_jdaTBY",
     "image_with_text_overlay_DPXRU8",
-    "react_product_selector_rjQCQY",
     "featured_collections_MFpNjj",
     "collection_list_NVDbTz",
     "collection_list_LEqCw4"
