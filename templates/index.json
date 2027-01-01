@@ -12,6 +12,36 @@
     "slideshow": {
       "type": "slideshow",
       "blocks": {
+        "image_r7gbFB": {
+          "type": "image",
+          "name": "Anniversary AS Roma",
+          "settings": {
+            "start_date": "2027-01-02 09:55",
+            "end_date": "",
+            "image": "shopify://shop_images/2500x900-slider-anniversary-centenario-as-roma.webp",
+            "mobile_image": "shopify://shop_images/1200x1600-slider-anniversary-centenario-as-roma.webp",
+            "subheading": "",
+            "subheading_size": "Headline-4",
+            "subheading_weight": "Regular",
+            "title": "",
+            "mobile_text_position": "place-self-center text-center",
+            "desktop_text_position": "sm:place-self-center sm:text-center",
+            "content_max_width": 780,
+            "button_1_text": "",
+            "button_1_link": "shopify://collections/as-roma-anniversary",
+            "button_1_style": "solid",
+            "button_1_variant": "primary",
+            "button_2_text": "",
+            "button_2_link": "",
+            "button_2_style": "outline",
+            "button_2_variant": "secondary",
+            "background": "",
+            "background_opacity": 10,
+            "text_color": "#ffffff",
+            "border_color": "",
+            "gradient_overlay": "linear-gradient(180deg, rgba(54, 54, 54, 0.2), rgba(4, 4, 4, 0.65) 100%)"
+          }
+        },
         "image_UqYwdb": {
           "type": "image",
           "name": "ASR Core Shield - Fleece",
@@ -164,45 +194,15 @@
             "border_color": "",
             "gradient_overlay": ""
           }
-        },
-        "image_r7gbFB": {
-          "type": "image",
-          "name": "Anniversary AS Roma",
-          "settings": {
-            "start_date": "2027-01-02 09:55",
-            "end_date": "",
-            "image": "shopify://shop_images/2500x900-slider-away-kit-26-27.jpg",
-            "mobile_image": "shopify://shop_images/1200x1600-slider-away-kit-26-27.jpg",
-            "subheading": "",
-            "subheading_size": "Headline-4",
-            "subheading_weight": "Regular",
-            "title": "",
-            "mobile_text_position": "place-self-center text-center",
-            "desktop_text_position": "sm:place-self-center sm:text-center",
-            "content_max_width": 780,
-            "button_1_text": "",
-            "button_1_link": "shopify://collections/kit-gara-away",
-            "button_1_style": "solid",
-            "button_1_variant": "primary",
-            "button_2_text": "",
-            "button_2_link": "",
-            "button_2_style": "outline",
-            "button_2_variant": "secondary",
-            "background": "",
-            "background_opacity": 10,
-            "text_color": "#ffffff",
-            "border_color": "",
-            "gradient_overlay": "linear-gradient(180deg, rgba(54, 54, 54, 0.2), rgba(4, 4, 4, 0.65) 100%)"
-          }
         }
       },
       "block_order": [
+        "image_r7gbFB",
         "image_UqYwdb",
         "image_jFwRbg",
         "image_J3t83i",
         "image_F63Mzh",
-        "image_XErMPn",
-        "image_r7gbFB"
+        "image_XErMPn"
       ],
       "settings": {
         "allow_transparent_header": false,
