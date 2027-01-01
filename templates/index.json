@@ -167,10 +167,9 @@
         },
         "image_r7gbFB": {
           "type": "image",
-          "name": "Away Kit 26/27",
-          "disabled": true,
+          "name": "Anniversary AS Roma",
           "settings": {
-            "start_date": "",
+            "start_date": "2027-01-02 09:55",
             "end_date": "",
             "image": "shopify://shop_images/2500x900-slider-away-kit-26-27.jpg",
             "mobile_image": "shopify://shop_images/1200x1600-slider-away-kit-26-27.jpg",
