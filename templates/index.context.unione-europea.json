@@ -15,7 +15,7 @@
   "sections": {
     "image_with_text_overlay_kB8GCe": {
       "type": "image-with-text-overlay",
-      "disabled": true,
+      "disabled": false,
       "settings": {
         "image_size": "auto",
         "image": "shopify://shop_images/2500x900-slider-dsquared2-x-as-roma.webp",
@@ -278,6 +278,11 @@
         "collection_bHVJHc",
         "collection_JDzgdX"
       ]
+    },
+    "featured_collections_9PyFa4": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {}
     }
   },
   "order": [
