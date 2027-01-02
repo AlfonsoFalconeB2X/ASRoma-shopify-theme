@@ -105,6 +105,11 @@
         "image_F63Mzh"
       ]
     },
+    "featured_collections_9PyFa4": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {}
+    },
     "featured_collections_ecqrJR": {
       "disabled": false,
       "settings": {},
@@ -278,11 +283,6 @@
         "collection_bHVJHc",
         "collection_JDzgdX"
       ]
-    },
-    "featured_collections_9PyFa4": {
-      "disabled": false,
-      "settings": {},
-      "blocks": {}
     }
   },
   "order": [
@@ -290,7 +290,6 @@
     "featured_collections_9PyFa4",
     "image_with_text_overlay_kB8GCe",
     "featured_collections_ecqrJR",
-    "react_product_selector_rjQCQY",
     "image_with_text_overlay_wQG487",
     "featured_collections_zw9Azr",
     "image_with_text_overlay_QLXfgU",
@@ -301,6 +300,7 @@
     "collection_list_YAtmYw",
     "image_with_text_overlay_789TTQ",
     "featured_collections_c4HQey",
+    "react_product_selector_rjQCQY",
     "featured_giftcard_AtRUhJ",
     "image_with_text_overlay_e7VyVW",
     "featured_collections_PVHEUF",
