@@ -16,7 +16,6 @@
       "blocks": {
         "message_g8Ehzk": {
           "type": "message",
-          "disabled": true,
           "settings": {
             "text": "<a href=\"/collections/as-roma-anniversary\" title=\"Centenario AS Roma\">ASR anniversary collection 🔥</a>"
           }
@@ -30,6 +29,7 @@
         },
         "message_C3RTzf": {
           "type": "message",
+          "disabled": true,
           "settings": {
             "text": "<a href=\"https://store.asroma.com/products/gift-card-as-roma\" title=\"https://store.asroma.com/products/gift-card-as-roma\">Regala la Gift Card AS Roma 🎁</a>"
           }
