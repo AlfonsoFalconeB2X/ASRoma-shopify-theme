@@ -67,13 +67,14 @@
           }
         },
         "image_XErMPn": {
+          "disabled": true,
           "settings": {
             "start_date": "2026-12-28 08:50",
             "mobile_image": "shopify://shop_images/1200x1600-slider-dsquared2-x-as-roma-new.webp"
           }
         },
         "image_UqYwdb": {
-          "disabled": false,
+          "disabled": true,
           "settings": {
             "end_date": "2026-12-28 08:50"
           }
