@@ -13,6 +13,50 @@
   },
   "parent": "index.json",
   "sections": {
+    "image_with_text_overlay_mckAnq": {
+      "type": "image-with-text-overlay",
+      "disabled": true,
+      "settings": {
+        "image_size": "auto",
+        "image": "shopify://shop_images/2500x900-slider-dsquared2-x-as-roma.webp",
+        "mobile_image": "shopify://shop_images/1200x1600-slider-dsquared2-x-as-roma-new.webp",
+        "enable_image_link": true,
+        "image_link": "shopify://collections/dsquared2-x-as-roma",
+        "allow_transparent_header": false,
+        "reveal_on_scroll": true,
+        "remove_vertical_spacing": false,
+        "content_width": "xs",
+        "mobile_text_position": "place-self-end-center text-center",
+        "desktop_text_position": "sm:place-self-end-center sm:text-center",
+        "overlay_bg": true,
+        "style_olverlay": "gradient"
+      },
+      "blocks": {
+        "heading_iHEKxR": {
+          "type": "heading",
+          "disabled": false,
+          "settings": {
+            "text": ""
+          }
+        },
+        "button_hC7RB4": {
+          "type": "button",
+          "disabled": false,
+          "settings": {
+            "style": "outline",
+            "text": "Scopri di più",
+            "url": "shopify://collections/dsquared2-x-as-roma",
+            "button_style": "link",
+            "button_variant": "secondary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_iHEKxR",
+        "button_hC7RB4"
+      ],
+      "name": "BANNER DSQUARED2"
+    },
     "slideshow": {
       "settings": {},
       "blocks": {
@@ -61,6 +105,11 @@
     },
     "featured_collections_ecqrJR": {
       "disabled": false,
+      "settings": {},
+      "blocks": {}
+    },
+    "react_product_selector_rjQCQY": {
+      "disabled": true,
       "settings": {},
       "blocks": {}
     },
@@ -201,11 +250,6 @@
         }
       }
     },
-    "react_product_selector_rjQCQY": {
-      "disabled": false,
-      "settings": {},
-      "blocks": {}
-    },
     "collection_list_LEqCw4": {
       "settings": {},
       "blocks": {
@@ -269,50 +313,6 @@
         "product_TaxE3p",
         "product_YgqD4k"
       ]
-    },
-    "image_with_text_overlay_mckAnq": {
-      "type": "image-with-text-overlay",
-      "disabled": true,
-      "settings": {
-        "image_size": "auto",
-        "image": "shopify://shop_images/2500x900-slider-dsquared2-x-as-roma.webp",
-        "mobile_image": "shopify://shop_images/1200x1600-slider-dsquared2-x-as-roma-new.webp",
-        "enable_image_link": true,
-        "image_link": "shopify://collections/dsquared2-x-as-roma",
-        "allow_transparent_header": false,
-        "reveal_on_scroll": true,
-        "remove_vertical_spacing": false,
-        "content_width": "xs",
-        "mobile_text_position": "place-self-end-center text-center",
-        "desktop_text_position": "sm:place-self-end-center sm:text-center",
-        "overlay_bg": true,
-        "style_olverlay": "gradient"
-      },
-      "blocks": {
-        "heading_iHEKxR": {
-          "type": "heading",
-          "disabled": false,
-          "settings": {
-            "text": ""
-          }
-        },
-        "button_hC7RB4": {
-          "type": "button",
-          "disabled": false,
-          "settings": {
-            "style": "outline",
-            "text": "Scopri di più",
-            "url": "shopify://collections/dsquared2-x-as-roma",
-            "button_style": "link",
-            "button_variant": "secondary"
-          }
-        }
-      },
-      "block_order": [
-        "heading_iHEKxR",
-        "button_hC7RB4"
-      ],
-      "name": "BANNER DSQUARED2"
     }
   },
   "order": [
