@@ -13,6 +13,50 @@
   },
   "parent": "index.json",
   "sections": {
+    "image_with_text_overlay_kB8GCe": {
+      "type": "image-with-text-overlay",
+      "disabled": true,
+      "settings": {
+        "image_size": "auto",
+        "image": "shopify://shop_images/2500x900-slider-dsquared2-x-as-roma.webp",
+        "mobile_image": "shopify://shop_images/1200x1600-slider-dsquared2-x-as-roma-new.webp",
+        "enable_image_link": true,
+        "image_link": "shopify://collections/dsquared2-x-as-roma",
+        "allow_transparent_header": false,
+        "reveal_on_scroll": true,
+        "remove_vertical_spacing": false,
+        "content_width": "xs",
+        "mobile_text_position": "place-self-end-center text-center",
+        "desktop_text_position": "sm:place-self-end-center sm:text-center",
+        "overlay_bg": true,
+        "style_olverlay": "gradient"
+      },
+      "blocks": {
+        "heading_UUr7ti": {
+          "type": "heading",
+          "disabled": false,
+          "settings": {
+            "text": ""
+          }
+        },
+        "button_PidUmh": {
+          "type": "button",
+          "disabled": false,
+          "settings": {
+            "style": "outline",
+            "text": "Scopri di più",
+            "url": "shopify://collections/dsquared2-x-as-roma",
+            "button_style": "link",
+            "button_variant": "secondary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_UUr7ti",
+        "button_PidUmh"
+      ],
+      "name": "BANNER DSQUARED2"
+    },
     "slideshow": {
       "disabled": false,
       "settings": {},
@@ -20,12 +64,14 @@
         "image_r7gbFB": {
           "disabled": false,
           "settings": {
+            "start_date": "2027-01-02 09:39",
             "gradient_overlay": "linear-gradient(180deg, rgba(NaN, NaN, NaN, 0), rgba(4, 4, 4, 0.65) 100%)"
           }
         },
         "image_XErMPn": {
           "settings": {
-            "start_date": "2026-12-28 08:44"
+            "start_date": "2026-12-28 08:44",
+            "end_date": "2027-01-02 09:39"
           }
         },
         "image_UqYwdb": {
@@ -60,6 +106,11 @@
       ]
     },
     "featured_collections_ecqrJR": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {}
+    },
+    "react_product_selector_rjQCQY": {
       "disabled": false,
       "settings": {},
       "blocks": {}
@@ -167,11 +218,6 @@
       },
       "blocks": {}
     },
-    "react_product_selector_rjQCQY": {
-      "disabled": false,
-      "settings": {},
-      "blocks": {}
-    },
     "featured_collections_MFpNjj": {
       "disabled": true,
       "settings": {},
@@ -232,50 +278,6 @@
         "collection_bHVJHc",
         "collection_JDzgdX"
       ]
-    },
-    "image_with_text_overlay_kB8GCe": {
-      "type": "image-with-text-overlay",
-      "disabled": true,
-      "settings": {
-        "image_size": "auto",
-        "image": "shopify://shop_images/2500x900-slider-dsquared2-x-as-roma.webp",
-        "mobile_image": "shopify://shop_images/1200x1600-slider-dsquared2-x-as-roma-new.webp",
-        "enable_image_link": true,
-        "image_link": "shopify://collections/dsquared2-x-as-roma",
-        "allow_transparent_header": false,
-        "reveal_on_scroll": true,
-        "remove_vertical_spacing": false,
-        "content_width": "xs",
-        "mobile_text_position": "place-self-end-center text-center",
-        "desktop_text_position": "sm:place-self-end-center sm:text-center",
-        "overlay_bg": true,
-        "style_olverlay": "gradient"
-      },
-      "blocks": {
-        "heading_UUr7ti": {
-          "type": "heading",
-          "disabled": false,
-          "settings": {
-            "text": ""
-          }
-        },
-        "button_PidUmh": {
-          "type": "button",
-          "disabled": false,
-          "settings": {
-            "style": "outline",
-            "text": "Scopri di più",
-            "url": "shopify://collections/dsquared2-x-as-roma",
-            "button_style": "link",
-            "button_variant": "secondary"
-          }
-        }
-      },
-      "block_order": [
-        "heading_UUr7ti",
-        "button_PidUmh"
-      ],
-      "name": "BANNER DSQUARED2"
     }
   },
   "order": [

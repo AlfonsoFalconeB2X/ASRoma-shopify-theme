@@ -20,15 +20,19 @@
       },
       "blocks": {
         "message_F8NQaN": {
-          "disabled": false,
+          "disabled": true,
+          "settings": {}
+        },
+        "message_C3RTzf": {
+          "disabled": true,
           "settings": {}
         },
         "message_PqTtHr": {
           "disabled": true,
           "settings": {}
         },
-        "message_C3RTzf": {
-          "disabled": true,
+        "message_g8Ehzk": {
+          "disabled": false,
           "settings": {}
         }
       },
